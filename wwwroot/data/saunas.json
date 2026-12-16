@@ -1,0 +1,442 @@
+[
+  {
+    "id": "s001",
+    "name": "ニコーリフレ",
+    "prefecture": "北海道",
+    "city": "札幌市",
+    "region": "北海道",
+    "isCustom": false
+  },
+  {
+    "id": "s002",
+    "name": "森のスパリゾート 北海道ホテル",
+    "prefecture": "北海道",
+    "city": "帯広市",
+    "region": "北海道",
+    "isCustom": false
+  },
+  {
+    "id": "s003",
+    "name": "酸ヶ湯温泉",
+    "prefecture": "青森県",
+    "city": "青森市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s004",
+    "name": "ゆっこ盛岡",
+    "prefecture": "岩手県",
+    "city": "盛岡市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s005",
+    "name": "スパメッツァ仙台 竜泉寺の湯",
+    "prefecture": "宮城県",
+    "city": "仙台市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s006",
+    "name": "ユーランドホテル八橋",
+    "prefecture": "秋田県",
+    "city": "秋田市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s007",
+    "name": "蔵王温泉 八百坊",
+    "prefecture": "山形県",
+    "city": "山形市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s008",
+    "name": "郡山湯処 まねきの湯",
+    "prefecture": "福島県",
+    "city": "郡山市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s009",
+    "name": "御老公の湯 境店",
+    "prefecture": "茨城県",
+    "city": "猿島郡境町",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s010",
+    "name": "ザ・グランドスパ南大門",
+    "prefecture": "栃木県",
+    "city": "宇都宮市",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s011",
+    "name": "毎日サウナ 前橋本店",
+    "prefecture": "群馬県",
+    "city": "前橋市",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s012",
+    "name": "草加健康センター",
+    "prefecture": "埼玉県",
+    "city": "草加市",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s013",
+    "name": "おふろcafé utatane",
+    "prefecture": "埼玉県",
+    "city": "さいたま市",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s014",
+    "name": "スパメッツァおおたか 竜泉寺の湯",
+    "prefecture": "千葉県",
+    "city": "流山市",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s015",
+    "name": "サウナ＆カプセルホテル北欧",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s016",
+    "name": "かるまる池袋",
+    "prefecture": "東京都",
+    "city": "豊島区",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s017",
+    "name": "黄金湯",
+    "prefecture": "東京都",
+    "city": "墨田区",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s018",
+    "name": "スカイスパYOKOHAMA",
+    "prefecture": "神奈川県",
+    "city": "横浜市",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s019",
+    "name": "サウナと天然温泉 じょんのび館",
+    "prefecture": "新潟県",
+    "city": "新潟市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s020",
+    "name": "スパ・アルプス",
+    "prefecture": "富山県",
+    "city": "富山市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s021",
+    "name": "金城温泉元湯",
+    "prefecture": "石川県",
+    "city": "金沢市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s022",
+    "name": "ゆけむり温泉 ゆ～遊",
+    "prefecture": "福井県",
+    "city": "福井市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s023",
+    "name": "ホテルマウント富士",
+    "prefecture": "山梨県",
+    "city": "南都留郡山中湖村",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s024",
+    "name": "The Sauna",
+    "prefecture": "長野県",
+    "city": "上水内郡信濃町",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s025",
+    "name": "大垣サウナ",
+    "prefecture": "岐阜県",
+    "city": "大垣市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s026",
+    "name": "サウナしきじ",
+    "prefecture": "静岡県",
+    "city": "静岡市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s027",
+    "name": "ウェルビー栄",
+    "prefecture": "愛知県",
+    "city": "名古屋市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s028",
+    "name": "ウェルビー今池",
+    "prefecture": "愛知県",
+    "city": "名古屋市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s029",
+    "name": "神馬の湯",
+    "prefecture": "三重県",
+    "city": "桑名市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s030",
+    "name": "都湯",
+    "prefecture": "滋賀県",
+    "city": "大津市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s031",
+    "name": "スパリゾート雄琴 あがりゃんせ",
+    "prefecture": "滋賀県",
+    "city": "大津市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s032",
+    "name": "白山湯 高辻店",
+    "prefecture": "京都府",
+    "city": "京都市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s033",
+    "name": "サウナの梅湯",
+    "prefecture": "京都府",
+    "city": "京都市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s034",
+    "name": "サウナ＆スパ 大東洋",
+    "prefecture": "大阪府",
+    "city": "大阪市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s035",
+    "name": "ニュージャパンサウナ＆スパ",
+    "prefecture": "大阪府",
+    "city": "大阪市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s036",
+    "name": "神戸サウナ＆スパ",
+    "prefecture": "兵庫県",
+    "city": "神戸市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s037",
+    "name": "奈良健康ランド",
+    "prefecture": "奈良県",
+    "city": "天理市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s038",
+    "name": "花山温泉 薬師の湯",
+    "prefecture": "和歌山県",
+    "city": "和歌山市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s039",
+    "name": "皆生温泉 汐の湯",
+    "prefecture": "鳥取県",
+    "city": "米子市",
+    "region": "中国",
+    "isCustom": false
+  },
+  {
+    "id": "s040",
+    "name": "ひかわ美人の湯",
+    "prefecture": "島根県",
+    "city": "出雲市",
+    "region": "中国",
+    "isCustom": false
+  },
+  {
+    "id": "s041",
+    "name": "岡山みやび温泉 大家族の湯",
+    "prefecture": "岡山県",
+    "city": "岡山市",
+    "region": "中国",
+    "isCustom": false
+  },
+  {
+    "id": "s042",
+    "name": "ニュージャパンEX",
+    "prefecture": "広島県",
+    "city": "広島市",
+    "region": "中国",
+    "isCustom": false
+  },
+  {
+    "id": "s043",
+    "name": "湯野温泉 芳山園",
+    "prefecture": "山口県",
+    "city": "周南市",
+    "region": "中国",
+    "isCustom": false
+  },
+  {
+    "id": "s044",
+    "name": "あらたえの湯",
+    "prefecture": "徳島県",
+    "city": "徳島市",
+    "region": "四国",
+    "isCustom": false
+  },
+  {
+    "id": "s045",
+    "name": "仏生山温泉 天平湯",
+    "prefecture": "香川県",
+    "city": "高松市",
+    "region": "四国",
+    "isCustom": false
+  },
+  {
+    "id": "s046",
+    "name": "伊予の湯治場 喜助の湯",
+    "prefecture": "愛媛県",
+    "city": "松山市",
+    "region": "四国",
+    "isCustom": false
+  },
+  {
+    "id": "s047",
+    "name": "姫若子の湯",
+    "prefecture": "高知県",
+    "city": "高知市",
+    "region": "四国",
+    "isCustom": false
+  },
+  {
+    "id": "s048",
+    "name": "ウェルビー福岡",
+    "prefecture": "福岡県",
+    "city": "福岡市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s049",
+    "name": "御船山楽園ホテル らかんの湯",
+    "prefecture": "佐賀県",
+    "city": "武雄市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s050",
+    "name": "サウナサン",
+    "prefecture": "長崎県",
+    "city": "佐世保市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s051",
+    "name": "湯らっくす",
+    "prefecture": "熊本県",
+    "city": "熊本市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s052",
+    "name": "寒の地獄旅館",
+    "prefecture": "大分県",
+    "city": "玖珠郡九重町",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s053",
+    "name": "FAV LUX 宮崎",
+    "prefecture": "宮崎県",
+    "city": "宮崎市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s054",
+    "name": "サウナ＆天然温泉 ニューニシノ",
+    "prefecture": "鹿児島県",
+    "city": "鹿児島市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s055",
+    "name": "琉球温泉 龍神の湯",
+    "prefecture": "沖縄県",
+    "city": "豊見城市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  }
+]

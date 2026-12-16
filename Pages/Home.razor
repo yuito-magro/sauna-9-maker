@@ -1,0 +1,326 @@
+@page "/"
+@inject HttpClient Http
+
+<PageTitle>私を構成する9つのサウナ メーカー</PageTitle>
+
+<section class="hero">
+    <p class="eyebrow">Sauna 9 Maker</p>
+    <h1>私を構成する9つのサウナ</h1>
+    <p>行ったサウナ、行きたいサウナ、自分を形作ったサウナを9つ選んで、3×3のグリッドにしよう。</p>
+</section>
+
+<section class="panel board-panel">
+    <div class="board-head">
+        <input class="title-input" @bind="title" @bind:event="oninput" maxlength="40" placeholder="タイトル（例：私を構成する9つのサウナ）" />
+        <input class="name-input" @bind="nickname" @bind:event="oninput" maxlength="20" placeholder="名前（ニックネーム）" />
+    </div>
+
+    <div class="grid" aria-label="選んだサウナの3×3グリッド">
+        @for (var i = 0; i < 9; i++)
+        {
+            var index = i;
+            if (index < selected.Count)
+            {
+                var sauna = selected[index];
+                <div class="tile region-@RegionClass(sauna.Region)">
+                    <span class="tile-number">@(index + 1)</span>
+                    <span class="tile-name">@sauna.Name</span>
+                    <span class="tile-place">@sauna.Prefecture@(string.IsNullOrWhiteSpace(sauna.City) ? "" : $"・{sauna.City}")</span>
+                    <span class="tile-actions">
+                        <button type="button" title="前へ移動" disabled="@(index == 0)" @onclick="() => Move(index, -1)">←</button>
+                        <button type="button" title="外す" @onclick="() => Remove(sauna)">×</button>
+                        <button type="button" title="後ろへ移動" disabled="@(index == selected.Count - 1)" @onclick="() => Move(index, 1)">→</button>
+                    </span>
+                </div>
+            }
+            else
+            {
+                <div class="tile tile-empty">
+                    <span class="tile-number">@(index + 1)</span>
+                    <span class="tile-empty-text">未選択</span>
+                </div>
+            }
+        }
+    </div>
+
+    <p class="board-status">
+        @selected.Count / 9 選択中
+        @if (selected.Count == 9)
+        {
+            <span>— 完成！（PNG保存とURL共有は次の段階で追加予定）</span>
+        }
+        else
+        {
+            <span>— あと @(9 - selected.Count) つ選べます</span>
+        }
+        @if (selected.Count > 0)
+        {
+            <button type="button" class="link-button" @onclick="ClearAll">すべて外す</button>
+        }
+    </p>
+    @if (!string.IsNullOrWhiteSpace(message))
+    {
+        <p class="message" role="status">@message</p>
+    }
+</section>
+
+<section class="panel">
+    <h2>サウナを探して選ぶ</h2>
+    <div class="filters">
+        <label>
+            キーワード
+            <input @bind="keyword" @bind:event="oninput" placeholder="施設名・市区町村・都道府県" />
+        </label>
+        <label>
+            地方
+            <select @bind="regionFilter" @bind:after="OnRegionChanged">
+                <option value="">すべての地方</option>
+                @foreach (var region in Regions)
+                {
+                    <option value="@region">@region</option>
+                }
+            </select>
+        </label>
+        <label>
+            都道府県
+            <select @bind="prefectureFilter">
+                <option value="">すべての都道府県</option>
+                @foreach (var prefecture in PrefectureOptions)
+                {
+                    <option value="@prefecture">@prefecture</option>
+                }
+            </select>
+        </label>
+    </div>
+
+    @if (loadError is not null)
+    {
+        <p class="message" role="alert">初期リストを読み込めませんでした（@loadError）。下の自由追加は使えます。</p>
+    }
+    else if (!loaded)
+    {
+        <p>初期リストを読み込み中...</p>
+    }
+    else
+    {
+        <p class="panel-note">候補 @Filtered.Count() 件（初期リスト @candidates.Count 件）。タップで選択／解除できます。</p>
+        <ul class="candidate-list">
+            @foreach (var sauna in Filtered)
+            {
+                var isSelected = selected.Any(s => s.Id == sauna.Id);
+                <li>
+                    <button type="button" class="candidate @(isSelected ? "candidate-selected" : "")"
+                            aria-pressed="@isSelected.ToString().ToLowerInvariant()" @onclick="() => Toggle(sauna)">
+                        <span class="candidate-name">@sauna.Name</span>
+                        <span class="candidate-place">@sauna.Prefecture@(string.IsNullOrWhiteSpace(sauna.City) ? "" : $"・{sauna.City}")</span>
+                        <span class="candidate-state">@(isSelected ? "選択中" : "選ぶ")</span>
+                    </button>
+                </li>
+            }
+        </ul>
+        @if (!Filtered.Any())
+        {
+            <p>条件に合うサウナがありません。キーワードを変えるか、下から自由追加してください。</p>
+        }
+    }
+</section>
+
+<section class="panel">
+    <h2>リストにないサウナを追加</h2>
+    <p class="panel-note">地元の銭湯や行きつけのサウナなど、初期リストにない施設をその場で追加して選べます。</p>
+    <div class="filters">
+        <label>
+            施設名（必須）
+            <input @bind="customName" maxlength="40" placeholder="例：近所の銭湯サウナ" />
+        </label>
+        <label>
+            都道府県
+            <select @bind="customPrefecture">
+                @foreach (var prefecture in AllPrefectures)
+                {
+                    <option value="@prefecture">@prefecture</option>
+                }
+            </select>
+        </label>
+        <label>
+            市区町村（任意）
+            <input @bind="customCity" maxlength="20" placeholder="例：大津市" />
+        </label>
+    </div>
+    <button type="button" class="primary-button" @onclick="AddCustom">追加して選ぶ</button>
+</section>
+
+<footer class="footer">
+    <p>初期リストは代表的な施設を手作業で集めたものです。施設名や所在地に誤りがあれば、自由追加で正しい名前を入れてください。写真は使わず、名前と都道府県のタイルで表示します。</p>
+</footer>
+
+@code {
+    private static readonly string[] Regions =
+        { "北海道", "東北", "関東", "中部", "近畿", "中国", "四国", "九州・沖縄" };
+
+    // 都道府県 → 地方（自由追加とフィルター用）
+    private static readonly Dictionary<string, string> PrefectureRegion = new()
+    {
+        ["北海道"] = "北海道",
+        ["青森県"] = "東北", ["岩手県"] = "東北", ["宮城県"] = "東北",
+        ["秋田県"] = "東北", ["山形県"] = "東北", ["福島県"] = "東北",
+        ["茨城県"] = "関東", ["栃木県"] = "関東", ["群馬県"] = "関東",
+        ["埼玉県"] = "関東", ["千葉県"] = "関東", ["東京都"] = "関東", ["神奈川県"] = "関東",
+        ["新潟県"] = "中部", ["富山県"] = "中部", ["石川県"] = "中部", ["福井県"] = "中部",
+        ["山梨県"] = "中部", ["長野県"] = "中部", ["岐阜県"] = "中部",
+        ["静岡県"] = "中部", ["愛知県"] = "中部",
+        ["三重県"] = "近畿", ["滋賀県"] = "近畿", ["京都府"] = "近畿",
+        ["大阪府"] = "近畿", ["兵庫県"] = "近畿", ["奈良県"] = "近畿", ["和歌山県"] = "近畿",
+        ["鳥取県"] = "中国", ["島根県"] = "中国", ["岡山県"] = "中国",
+        ["広島県"] = "中国", ["山口県"] = "中国",
+        ["徳島県"] = "四国", ["香川県"] = "四国", ["愛媛県"] = "四国", ["高知県"] = "四国",
+        ["福岡県"] = "九州・沖縄", ["佐賀県"] = "九州・沖縄", ["長崎県"] = "九州・沖縄",
+        ["熊本県"] = "九州・沖縄", ["大分県"] = "九州・沖縄", ["宮崎県"] = "九州・沖縄",
+        ["鹿児島県"] = "九州・沖縄", ["沖縄県"] = "九州・沖縄",
+    };
+
+    private static readonly string[] AllPrefectures = PrefectureRegion.Keys.ToArray();
+
+    private readonly List<Sauna> candidates = new();
+    private readonly List<Sauna> selected = new();
+
+    private bool loaded;
+    private string? loadError;
+    private string message = string.Empty;
+
+    private string title = "私を構成する9つのサウナ";
+    private string nickname = string.Empty;
+
+    private string keyword = string.Empty;
+    private string regionFilter = string.Empty;
+    private string prefectureFilter = string.Empty;
+
+    private string customName = string.Empty;
+    private string customPrefecture = "滋賀県";
+    private string customCity = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            var list = await Http.GetFromJsonAsync<List<Sauna>>("data/saunas.json");
+            if (list is not null)
+            {
+                candidates.AddRange(list);
+            }
+        }
+        catch (Exception ex)
+        {
+            loadError = ex.GetType().Name;
+        }
+        loaded = true;
+    }
+
+    private IEnumerable<string> PrefectureOptions =>
+        AllPrefectures.Where(p => string.IsNullOrEmpty(regionFilter) || PrefectureRegion[p] == regionFilter);
+
+    private IEnumerable<Sauna> Filtered => candidates.Where(s =>
+        (string.IsNullOrEmpty(regionFilter) || s.Region == regionFilter) &&
+        (string.IsNullOrEmpty(prefectureFilter) || s.Prefecture == prefectureFilter) &&
+        (string.IsNullOrWhiteSpace(keyword) ||
+         s.Name.Contains(keyword.Trim(), StringComparison.OrdinalIgnoreCase) ||
+         s.City.Contains(keyword.Trim(), StringComparison.OrdinalIgnoreCase) ||
+         s.Prefecture.Contains(keyword.Trim(), StringComparison.OrdinalIgnoreCase)));
+
+    private void OnRegionChanged()
+    {
+        // 地方を変えたら、範囲外になった都道府県フィルターは外す
+        if (!string.IsNullOrEmpty(prefectureFilter) &&
+            !string.IsNullOrEmpty(regionFilter) &&
+            PrefectureRegion[prefectureFilter] != regionFilter)
+        {
+            prefectureFilter = string.Empty;
+        }
+    }
+
+    private void Toggle(Sauna sauna)
+    {
+        message = string.Empty;
+        var existing = selected.FirstOrDefault(s => s.Id == sauna.Id);
+        if (existing is not null)
+        {
+            selected.Remove(existing);
+            return;
+        }
+        if (selected.Count >= 9)
+        {
+            message = "すでに9つ選んでいます。入れ替えるには、先にグリッドの × で1つ外してください。";
+            return;
+        }
+        selected.Add(sauna);
+    }
+
+    private void Remove(Sauna sauna) => selected.Remove(sauna);
+
+    private void ClearAll()
+    {
+        selected.Clear();
+        message = string.Empty;
+    }
+
+    private void Move(int index, int delta)
+    {
+        var target = index + delta;
+        if (target < 0 || target >= selected.Count)
+        {
+            return;
+        }
+        (selected[index], selected[target]) = (selected[target], selected[index]);
+    }
+
+    private void AddCustom()
+    {
+        message = string.Empty;
+        var name = customName.Trim();
+        if (string.IsNullOrEmpty(name))
+        {
+            message = "施設名を入力してください。";
+            return;
+        }
+        var duplicate = candidates.FirstOrDefault(s =>
+            s.Name == name && s.Prefecture == customPrefecture);
+        if (duplicate is not null)
+        {
+            Toggle(duplicate);
+            message = $"「{name}」はすでにリストにあるので、そちらを選択／解除しました。";
+            customName = string.Empty;
+            customCity = string.Empty;
+            return;
+        }
+        var sauna = new Sauna
+        {
+            Id = $"custom-{Guid.NewGuid():N}",
+            Name = name,
+            Prefecture = customPrefecture,
+            City = customCity.Trim(),
+            Region = PrefectureRegion[customPrefecture],
+            IsCustom = true,
+        };
+        candidates.Insert(0, sauna);
+        customName = string.Empty;
+        customCity = string.Empty;
+        if (selected.Count >= 9)
+        {
+            message = $"「{name}」を候補に追加しました。9つ選択中のため、グリッドへ入れるには先に1つ外してください。";
+            return;
+        }
+        selected.Add(sauna);
+    }
+
+    private static string RegionClass(string region) => region switch
+    {
+        "北海道" => "hokkaido",
+        "東北" => "tohoku",
+        "関東" => "kanto",
+        "中部" => "chubu",
+        "近畿" => "kinki",
+        "中国" => "chugoku",
+        "四国" => "shikoku",
+        _ => "kyushu",
+    };
+}
