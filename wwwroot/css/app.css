@@ -199,3 +199,11 @@ label input, label select { margin-top: 4px; color: var(--ink); }
     z-index: 1000;
 }
 #blazor-error-ui .dismiss { cursor: pointer; position: absolute; right: 0.75rem; top: 0.5rem; }
+
+.export-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; }
+.export-actions .primary-button { margin-top: 0; }
+.export-actions .primary-button:disabled { opacity: 0.45; cursor: default; }
+.download-button { text-decoration: none; display: inline-block; }
+.png-preview { margin: 16px 0 0; text-align: center; }
+.png-preview img { max-width: min(100%, 480px); height: auto; border: 1px solid var(--border); border-radius: 12px; }
+.png-preview figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 8px; }

@@ -1,5 +1,6 @@
 @page "/"
 @inject HttpClient Http
+@inject IJSRuntime JS
 
 <PageTitle>私を構成する9つのサウナ メーカー</PageTitle>
 
@@ -11,8 +12,8 @@
 
 <section class="panel board-panel">
     <div class="board-head">
-        <input class="title-input" @bind="title" @bind:event="oninput" maxlength="40" placeholder="タイトル（例：私を構成する9つのサウナ）" />
-        <input class="name-input" @bind="nickname" @bind:event="oninput" maxlength="20" placeholder="名前（ニックネーム）" />
+        <input class="title-input" @bind="title" @bind:event="oninput" @bind:after="InvalidatePng" maxlength="40" placeholder="タイトル（例：私を構成する9つのサウナ）" />
+        <input class="name-input" @bind="nickname" @bind:event="oninput" @bind:after="InvalidatePng" maxlength="20" placeholder="名前（ニックネーム）" />
     </div>
 
     <div class="grid" aria-label="選んだサウナの3×3グリッド">
@@ -47,7 +48,7 @@
         @selected.Count / 9 選択中
         @if (selected.Count == 9)
         {
-            <span>— 完成！（PNG保存とURL共有は次の段階で追加予定）</span>
+            <span>— 完成！PNG画像として保存できます（URL共有は次の段階）</span>
         }
         else
         {
@@ -61,6 +62,23 @@
     @if (!string.IsNullOrWhiteSpace(message))
     {
         <p class="message" role="status">@message</p>
+    }
+
+    <div class="export-actions">
+        <button type="button" class="primary-button" disabled="@(selected.Count == 0 || exporting)" @onclick="ExportPng">
+            @(exporting ? "画像を作成中..." : "PNG画像を作る")
+        </button>
+        @if (pngDataUrl is not null)
+        {
+            <a class="primary-button download-button" href="@pngDataUrl" download="sauna-9.png">PNGをダウンロード</a>
+        }
+    </div>
+    @if (pngDataUrl is not null)
+    {
+        <figure class="png-preview">
+            <img src="@pngDataUrl" alt="作成した3×3グリッドのPNG画像プレビュー" />
+            <figcaption>スマホでは画像を長押しして保存もできます。選択やタイトルを変えたら、もう一度「PNG画像を作る」を押してください。</figcaption>
+        </figure>
     }
 </section>
 
@@ -187,6 +205,8 @@
     private bool loaded;
     private string? loadError;
     private string message = string.Empty;
+    private string? pngDataUrl;
+    private bool exporting;
 
     private string title = "私を構成する9つのサウナ";
     private string nickname = string.Empty;
@@ -241,6 +261,7 @@
     private void Toggle(Sauna sauna)
     {
         message = string.Empty;
+        InvalidatePng();
         var existing = selected.FirstOrDefault(s => s.Id == sauna.Id);
         if (existing is not null)
         {
@@ -255,12 +276,17 @@
         selected.Add(sauna);
     }
 
-    private void Remove(Sauna sauna) => selected.Remove(sauna);
+    private void Remove(Sauna sauna)
+    {
+        selected.Remove(sauna);
+        InvalidatePng();
+    }
 
     private void ClearAll()
     {
         selected.Clear();
         message = string.Empty;
+        InvalidatePng();
     }
 
     private void Move(int index, int delta)
@@ -271,11 +297,13 @@
             return;
         }
         (selected[index], selected[target]) = (selected[target], selected[index]);
+        InvalidatePng();
     }
 
     private void AddCustom()
     {
         message = string.Empty;
+        InvalidatePng();
         var name = customName.Trim();
         if (string.IsNullOrEmpty(name))
         {
@@ -310,6 +338,46 @@
             return;
         }
         selected.Add(sauna);
+    }
+
+    private void InvalidatePng() => pngDataUrl = null;
+
+    private async Task ExportPng()
+    {
+        if (selected.Count == 0 || exporting)
+        {
+            return;
+        }
+        exporting = true;
+        message = string.Empty;
+        try
+        {
+            var payload = new
+            {
+                title = string.IsNullOrWhiteSpace(title) ? "私を構成する9つのサウナ" : title.Trim(),
+                nickname = nickname.Trim(),
+                tiles = selected.Select(s => new
+                {
+                    name = s.Name,
+                    prefecture = s.Prefecture,
+                    city = s.City,
+                    region = s.Region,
+                }).ToArray(),
+            };
+            pngDataUrl = await JS.InvokeAsync<string>("sauna9Export.createPng", payload);
+            message = selected.Count == 9
+                ? "PNG画像を作りました。ダウンロードボタンか、画像の長押しで保存できます。"
+                : $"PNG画像を作りました（{selected.Count} / 9 選択中。未選択の枠もそのまま入ります）。";
+        }
+        catch (Exception ex)
+        {
+            pngDataUrl = null;
+            message = $"PNG画像を作れませんでした（{ex.GetType().Name}）。ページを再読み込みして、もう一度試してください。";
+        }
+        finally
+        {
+            exporting = false;
+        }
     }
 
     private static string RegionClass(string region) => region switch
