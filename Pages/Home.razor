@@ -1,6 +1,11 @@
 @page "/"
+@using System.Text
+@using System.Text.Encodings.Web
+@using System.Text.Json
+@using System.Text.Json.Serialization
 @inject HttpClient Http
 @inject IJSRuntime JS
+@inject NavigationManager Nav
 
 <PageTitle>私を構成する9つのサウナ メーカー</PageTitle>
 
@@ -48,7 +53,7 @@
         @selected.Count / 9 選択中
         @if (selected.Count == 9)
         {
-            <span>— 完成！PNG画像として保存できます（URL共有は次の段階）</span>
+            <span>— 完成！PNG画像の保存やURL共有ができます</span>
         }
         else
         {
@@ -79,6 +84,22 @@
             <img src="@pngDataUrl" alt="作成した3×3グリッドのPNG画像プレビュー" />
             <figcaption>スマホでは画像を長押しして保存もできます。選択やタイトルを変えたら、もう一度「PNG画像を作る」を押してください。</figcaption>
         </figure>
+    }
+
+    <div class="share-actions">
+        <button type="button" class="primary-button" disabled="@(selected.Count == 0)" @onclick="CreateShareUrl">
+            共有URLを作る
+        </button>
+        @if (shareUrl is not null)
+        {
+            <button type="button" class="primary-button secondary-button" @onclick="CopyShareUrl">URLをコピー</button>
+            <button type="button" class="primary-button secondary-button" @onclick="ShareViaSheet">共有する</button>
+        }
+    </div>
+    @if (shareUrl is not null)
+    {
+        <input class="share-url" readonly value="@shareUrl" aria-label="共有URL" />
+        <p class="panel-note">このURLを開くと、タイトル・名前・選んだサウナ（並び順と自由追加分も含む）が復元されます。選択やタイトルを変えたら、もう一度「共有URLを作る」を押してください。</p>
     }
 </section>
 
@@ -207,6 +228,7 @@
     private string message = string.Empty;
     private string? pngDataUrl;
     private bool exporting;
+    private string? shareUrl;
 
     private string title = "私を構成する9つのサウナ";
     private string nickname = string.Empty;
@@ -234,6 +256,7 @@
             loadError = ex.GetType().Name;
         }
         loaded = true;
+        RestoreFromUrl();
     }
 
     private IEnumerable<string> PrefectureOptions =>
@@ -340,7 +363,197 @@
         selected.Add(sauna);
     }
 
-    private void InvalidatePng() => pngDataUrl = null;
+    private void InvalidatePng()
+    {
+        pngDataUrl = null;
+        shareUrl = null;
+    }
+
+    // ---- URL共有 ----
+    // 状態（タイトル・名前・選択と並び順・自由追加分）をJSONにして
+    // Base64URLで ?d=... に埋め込む。サーバーには何も保存しない。
+    private sealed class ShareState
+    {
+        [JsonPropertyName("v")] public int Version { get; set; } = 1;
+        [JsonPropertyName("t")] public string? Title { get; set; }
+        [JsonPropertyName("n")] public string? Nickname { get; set; }
+        [JsonPropertyName("i")] public List<ShareItem> Items { get; set; } = new();
+    }
+
+    private sealed class ShareItem
+    {
+        // 初期リストの施設はIdだけ、自由追加分は名前・都道府県・市区町村を持つ
+        [JsonPropertyName("id")] public string? Id { get; set; }
+        [JsonPropertyName("name")] public string? Name { get; set; }
+        [JsonPropertyName("pref")] public string? Prefecture { get; set; }
+        [JsonPropertyName("city")] public string? City { get; set; }
+    }
+
+    private void CreateShareUrl()
+    {
+        if (selected.Count == 0)
+        {
+            return;
+        }
+        var state = new ShareState
+        {
+            Title = title.Trim(),
+            Nickname = nickname.Trim(),
+            Items = selected.Select(s => s.IsCustom
+                ? new ShareItem { Name = s.Name, Prefecture = s.Prefecture, City = s.City }
+                : new ShareItem { Id = s.Id }).ToList(),
+        };
+        var json = JsonSerializer.Serialize(state,
+            new JsonSerializerOptions { Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping });
+        var encoded = Convert.ToBase64String(Encoding.UTF8.GetBytes(json))
+            .Replace('+', '-').Replace('/', '_').TrimEnd('=');
+        shareUrl = $"{Nav.BaseUri}?d={encoded}";
+        message = "共有URLを作りました。コピーして送るか、「共有する」から送ってください。";
+    }
+
+    private async Task CopyShareUrl()
+    {
+        if (shareUrl is null)
+        {
+            return;
+        }
+        var ok = await JS.InvokeAsync<bool>("sauna9Share.copyText", shareUrl);
+        message = ok
+            ? "共有URLをコピーしました。"
+            : "コピーできませんでした。URL欄を長押し／選択してコピーしてください。";
+    }
+
+    private async Task ShareViaSheet()
+    {
+        if (shareUrl is null)
+        {
+            return;
+        }
+        var shareTitle = string.IsNullOrWhiteSpace(title) ? "私を構成する9つのサウナ" : title.Trim();
+        var result = await JS.InvokeAsync<string>(
+            "sauna9Share.share", shareTitle, "#私を構成する9つのサウナ", shareUrl);
+        message = result switch
+        {
+            "shared" => "共有しました。",
+            "copied" => "共有シートが使えないため、URLをコピーしました。",
+            "cancelled" => "共有をやめました。URLはそのまま使えます。",
+            _ => "共有できませんでした。URL欄を長押し／選択してコピーしてください。",
+        };
+    }
+
+    private void RestoreFromUrl()
+    {
+        var encoded = GetQueryValue(Nav.Uri, "d");
+        if (string.IsNullOrEmpty(encoded))
+        {
+            return;
+        }
+        try
+        {
+            var base64 = encoded.Replace('-', '+').Replace('_', '/');
+            base64 = base64.PadRight(base64.Length + (4 - base64.Length % 4) % 4, '=');
+            var json = Encoding.UTF8.GetString(Convert.FromBase64String(base64));
+            var state = JsonSerializer.Deserialize<ShareState>(json);
+            if (state is null || state.Version != 1)
+            {
+                message = "共有URLを読み取れませんでした。URLが途中で切れていないか確認してください。";
+                return;
+            }
+
+            if (!string.IsNullOrWhiteSpace(state.Title))
+            {
+                title = Truncate(state.Title.Trim(), 40);
+            }
+            nickname = Truncate((state.Nickname ?? string.Empty).Trim(), 20);
+
+            var skipped = 0;
+            foreach (var item in state.Items.Take(9))
+            {
+                if (selected.Count >= 9)
+                {
+                    break;
+                }
+                if (!string.IsNullOrEmpty(item.Id))
+                {
+                    var sauna = candidates.FirstOrDefault(s => s.Id == item.Id);
+                    if (sauna is null || selected.Any(s => s.Id == sauna.Id))
+                    {
+                        skipped++;
+                        continue;
+                    }
+                    selected.Add(sauna);
+                }
+                else if (!string.IsNullOrWhiteSpace(item.Name) &&
+                         item.Prefecture is not null &&
+                         PrefectureRegion.ContainsKey(item.Prefecture))
+                {
+                    var name = Truncate(item.Name.Trim(), 40);
+                    var existing = candidates.FirstOrDefault(s =>
+                        s.Name == name && s.Prefecture == item.Prefecture);
+                    if (existing is not null)
+                    {
+                        if (selected.Any(s => s.Id == existing.Id))
+                        {
+                            skipped++;
+                            continue;
+                        }
+                        selected.Add(existing);
+                        continue;
+                    }
+                    var custom = new Sauna
+                    {
+                        Id = $"custom-{Guid.NewGuid():N}",
+                        Name = name,
+                        Prefecture = item.Prefecture,
+                        City = Truncate((item.City ?? string.Empty).Trim(), 20),
+                        Region = PrefectureRegion[item.Prefecture],
+                        IsCustom = true,
+                    };
+                    candidates.Insert(0, custom);
+                    selected.Add(custom);
+                }
+                else
+                {
+                    skipped++;
+                }
+            }
+
+            message = skipped > 0
+                ? $"共有URLから{selected.Count}件を復元しました（読み取れない項目が{skipped}件ありました）。"
+                : $"共有URLから{selected.Count}件を復元しました。そのまま編集もできます。";
+        }
+        catch (Exception)
+        {
+            message = "共有URLを読み取れませんでした。URLが途中で切れていないか確認してください。";
+        }
+    }
+
+    private static string? GetQueryValue(string uri, string key)
+    {
+        var queryStart = uri.IndexOf('?');
+        if (queryStart < 0)
+        {
+            return null;
+        }
+        var query = uri[(queryStart + 1)..];
+        var hash = query.IndexOf('#');
+        if (hash >= 0)
+        {
+            query = query[..hash];
+        }
+        foreach (var pair in query.Split('&', StringSplitOptions.RemoveEmptyEntries))
+        {
+            var eq = pair.IndexOf('=');
+            if (eq > 0 && pair[..eq] == key)
+            {
+                return Uri.UnescapeDataString(pair[(eq + 1)..]);
+            }
+        }
+        return null;
+    }
+
+    private static string Truncate(string value, int maxLength) =>
+        value.Length <= maxLength ? value : value[..maxLength];
 
     private async Task ExportPng()
     {
