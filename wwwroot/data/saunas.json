@@ -178,7 +178,11 @@
     "prefecture": "新潟県",
     "city": "新潟市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "自然"
+    ]
   },
   {
     "id": "s020",
@@ -186,7 +190,10 @@
     "prefecture": "富山県",
     "city": "富山市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s021",
@@ -202,7 +209,11 @@
     "prefecture": "福井県",
     "city": "福井市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "ロウリュ"
+    ]
   },
   {
     "id": "s023",
@@ -484,7 +495,12 @@
     "prefecture": "福岡県",
     "city": "福岡市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ",
+      "アウフグース"
+    ]
   },
   {
     "id": "s049",
@@ -492,7 +508,11 @@
     "prefecture": "佐賀県",
     "city": "武雄市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系"
+    ]
   },
   {
     "id": "s050",
@@ -500,7 +520,11 @@
     "prefecture": "長崎県",
     "city": "佐世保市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース"
+    ]
   },
   {
     "id": "s051",
@@ -516,7 +540,13 @@
     "prefecture": "大分県",
     "city": "玖珠郡九重町",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "水風呂キンキン",
+      "ホテル・旅館",
+      "自然",
+      "静か"
+    ]
   },
   {
     "id": "s053",
@@ -524,7 +554,13 @@
     "prefecture": "宮崎県",
     "city": "宮崎市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ",
+      "外気浴",
+      "水風呂キンキン"
+    ]
   },
   {
     "id": "s054",
@@ -532,7 +568,10 @@
     "prefecture": "鹿児島県",
     "city": "鹿児島市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s055",
@@ -540,7 +579,12 @@
     "prefecture": "沖縄県",
     "city": "豊見城市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ",
+      "アウフグース"
+    ]
   },
   {
     "id": "s056",
@@ -841,7 +885,10 @@
     "prefecture": "新潟県",
     "city": "長岡市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "自然"
+    ]
   },
   {
     "id": "s088",
@@ -857,7 +904,10 @@
     "prefecture": "富山県",
     "city": "高岡市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
   },
   {
     "id": "s090",
@@ -865,7 +915,10 @@
     "prefecture": "石川県",
     "city": "金沢市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s091",
@@ -873,7 +926,10 @@
     "prefecture": "石川県",
     "city": "金沢市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s092",
@@ -881,7 +937,10 @@
     "prefecture": "福井県",
     "city": "福井市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s093",
@@ -889,7 +948,11 @@
     "prefecture": "福井県",
     "city": "福井市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "外気浴"
+    ]
   },
   {
     "id": "s094",
@@ -1407,7 +1470,12 @@
     "prefecture": "福岡県",
     "city": "福岡市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "ロウリュ",
+      "外気浴"
+    ]
   },
   {
     "id": "s143",
@@ -1415,7 +1483,13 @@
     "prefecture": "福岡県",
     "city": "福岡市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "熱め",
+      "マイルド",
+      "ロウリュ"
+    ]
   },
   {
     "id": "s144",
@@ -1423,7 +1497,10 @@
     "prefecture": "福岡県",
     "city": "福岡市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s145",
@@ -1431,7 +1508,12 @@
     "prefecture": "福岡県",
     "city": "北九州市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "ロウリュ",
+      "アウフグース"
+    ]
   },
   {
     "id": "s146",
@@ -1439,7 +1521,12 @@
     "prefecture": "佐賀県",
     "city": "佐賀市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "ロウリュ",
+      "アウフグース"
+    ]
   },
   {
     "id": "s147",
@@ -1447,7 +1534,10 @@
     "prefecture": "佐賀県",
     "city": "三養基郡上峰町",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s148",
@@ -1463,7 +1553,11 @@
     "prefecture": "長崎県",
     "city": "島原市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s150",
@@ -1471,7 +1565,13 @@
     "prefecture": "熊本県",
     "city": "熊本市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "ロウリュ",
+      "外気浴",
+      "静か"
+    ]
   },
   {
     "id": "s151",
@@ -1479,7 +1579,10 @@
     "prefecture": "熊本県",
     "city": "熊本市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
   },
   {
     "id": "s152",
@@ -1487,7 +1590,10 @@
     "prefecture": "大分県",
     "city": "別府市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "にぎやか"
+    ]
   },
   {
     "id": "s153",
@@ -1495,7 +1601,12 @@
     "prefecture": "大分県",
     "city": "別府市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s154",
@@ -1519,7 +1630,11 @@
     "prefecture": "鹿児島県",
     "city": "鹿児島市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "マイルド"
+    ]
   },
   {
     "id": "s157",
@@ -1535,7 +1650,10 @@
     "prefecture": "沖縄県",
     "city": "中頭郡北谷町",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "マイルド"
+    ]
   },
   {
     "id": "s159",
@@ -1543,7 +1661,13 @@
     "prefecture": "沖縄県",
     "city": "南城市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "熱め",
+      "ロウリュ",
+      "水風呂やさしめ"
+    ]
   },
   {
     "id": "s160",
@@ -5609,6 +5733,1266 @@
       "ロウリュ",
       "外気浴",
       "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s515",
+    "name": "極楽湯 槇尾店",
+    "prefecture": "新潟県",
+    "city": "新潟市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s516",
+    "name": "弥彦桜井郷温泉 さくらの湯",
+    "prefecture": "新潟県",
+    "city": "弥彦村",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s517",
+    "name": "Snow Peak FIELD SUITE SPA HEADQUARTERS",
+    "prefecture": "新潟県",
+    "city": "三条市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "自然",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s518",
+    "name": "天然温泉 釜ぶたの湯",
+    "prefecture": "新潟県",
+    "city": "上越市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s519",
+    "name": "野天風呂 七福の湯 上越店",
+    "prefecture": "新潟県",
+    "city": "上越市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s520",
+    "name": "ナステビュウ湯の山",
+    "prefecture": "新潟県",
+    "city": "十日町市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s521",
+    "name": "新潟市小須戸温泉健康センター 花の湯館",
+    "prefecture": "新潟県",
+    "city": "新潟市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s522",
+    "name": "えちご川口温泉リゾート",
+    "prefecture": "新潟県",
+    "city": "長岡市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s523",
+    "name": "スーパー銭湯 越後長岡 ゆらいや",
+    "prefecture": "新潟県",
+    "city": "長岡市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s524",
+    "name": "天然温泉 海王",
+    "prefecture": "富山県",
+    "city": "射水市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s525",
+    "name": "湯屋 FUROBAKKA",
+    "prefecture": "富山県",
+    "city": "黒部市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "ロウリュ",
+      "外気浴",
+      "自然"
+    ]
+  },
+  {
+    "id": "s526",
+    "name": "高原鉱泉",
+    "prefecture": "富山県",
+    "city": "富山市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s527",
+    "name": "Sauna Talo Toyama（サウナタロトヤマ）",
+    "prefecture": "富山県",
+    "city": "富山市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s528",
+    "name": "天然温泉 風の森",
+    "prefecture": "富山県",
+    "city": "小矢部市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s529",
+    "name": "氷見温泉郷 総湯",
+    "prefecture": "富山県",
+    "city": "氷見市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s530",
+    "name": "SPA BALNAGE（スパ・バルナージュ）",
+    "prefecture": "富山県",
+    "city": "魚津市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s531",
+    "name": "37BASE",
+    "prefecture": "富山県",
+    "city": "南砺市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "静か"
+    ]
+  },
+  {
+    "id": "s532",
+    "name": "舟橋・立山天然温泉 湯めごこち",
+    "prefecture": "富山県",
+    "city": "中新川郡舟橋村",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s533",
+    "name": "満天の湯 金沢店",
+    "prefecture": "石川県",
+    "city": "金沢市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s534",
+    "name": "浅の川温泉 湯楽",
+    "prefecture": "石川県",
+    "city": "金沢市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "自然"
+    ]
+  },
+  {
+    "id": "s535",
+    "name": "大和温泉",
+    "prefecture": "石川県",
+    "city": "金沢市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s536",
+    "name": "兼六温泉",
+    "prefecture": "石川県",
+    "city": "金沢市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "銭湯",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s537",
+    "name": "こばし湯",
+    "prefecture": "石川県",
+    "city": "金沢市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s538",
+    "name": "瓢箪湯",
+    "prefecture": "石川県",
+    "city": "金沢市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s539",
+    "name": "松の湯",
+    "prefecture": "石川県",
+    "city": "金沢市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s540",
+    "name": "くわな湯",
+    "prefecture": "石川県",
+    "city": "金沢市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s541",
+    "name": "バードハミング鳥越（弘法の湯）",
+    "prefecture": "石川県",
+    "city": "白山市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "自然",
+      "静か"
+    ]
+  },
+  {
+    "id": "s542",
+    "name": "越のゆ鯖江店",
+    "prefecture": "福井県",
+    "city": "鯖江市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "アウフグース",
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s543",
+    "name": "東尋坊三国温泉 ゆあぽ〜と",
+    "prefecture": "福井県",
+    "city": "坂井市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s544",
+    "name": "越前温泉 露天風呂「漁火」",
+    "prefecture": "福井県",
+    "city": "丹生郡越前町",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s545",
+    "name": "スーパー銭湯 花の湯",
+    "prefecture": "福井県",
+    "city": "福井市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s546",
+    "name": "たきのゆ",
+    "prefecture": "福井県",
+    "city": "福井市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s547",
+    "name": "あっ宝んど",
+    "prefecture": "福井県",
+    "city": "大野市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s548",
+    "name": "セントピアあわら",
+    "prefecture": "福井県",
+    "city": "あわら市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s549",
+    "name": "YONETSU-KANささおか（余熱館ささおか）",
+    "prefecture": "福井県",
+    "city": "あわら市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s550",
+    "name": "敦賀きらめき温泉 リラ・ポート",
+    "prefecture": "福井県",
+    "city": "敦賀市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s551",
+    "name": "ふくの湯 早良店",
+    "prefecture": "福岡県",
+    "city": "福岡市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s552",
+    "name": "新宮温泉 ふくの湯",
+    "prefecture": "福岡県",
+    "city": "糟屋郡新宮町",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "水風呂キンキン",
+      "水風呂やさしめ"
+    ]
+  },
+  {
+    "id": "s553",
+    "name": "筑紫野 天拝の郷",
+    "prefecture": "福岡県",
+    "city": "筑紫野市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "ロウリュ",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s554",
+    "name": "宗像王丸・天然温泉 やまつばさ",
+    "prefecture": "福岡県",
+    "city": "宗像市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s555",
+    "name": "SHIAGARU SAUNA 福岡天神店",
+    "prefecture": "福岡県",
+    "city": "福岡市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "静か"
+    ]
+  },
+  {
+    "id": "s556",
+    "name": "サウナヨーガン福岡天神",
+    "prefecture": "福岡県",
+    "city": "福岡市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "水風呂キンキン",
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s557",
+    "name": "湯らっくすAMBIENT 福岡今泉店",
+    "prefecture": "福岡県",
+    "city": "福岡市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s558",
+    "name": "TOTOPA博多駅前店",
+    "prefecture": "福岡県",
+    "city": "福岡市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s559",
+    "name": "照葉スパリゾート門司店",
+    "prefecture": "福岡県",
+    "city": "北九州市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s560",
+    "name": "大牟田天然温泉 最高の湯",
+    "prefecture": "福岡県",
+    "city": "大牟田市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s561",
+    "name": "嬉野温泉 枯淡嬉野",
+    "prefecture": "佐賀県",
+    "city": "嬉野市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "静か",
+      "モダン",
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s562",
+    "name": "奥武雄温泉 風の森",
+    "prefecture": "佐賀県",
+    "city": "武雄市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s563",
+    "name": "古湯温泉 佐賀風雅",
+    "prefecture": "佐賀県",
+    "city": "佐賀市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s564",
+    "name": "三瀬温泉 やまびこの湯",
+    "prefecture": "佐賀県",
+    "city": "佐賀市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s565",
+    "name": "鳴神温泉 ななのゆ",
+    "prefecture": "佐賀県",
+    "city": "唐津市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s566",
+    "name": "ヌルヌル有田温泉（有田温泉）",
+    "prefecture": "佐賀県",
+    "city": "西松浦郡有田町",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s567",
+    "name": "きゅうらぎ温泉 佐用姫の湯",
+    "prefecture": "佐賀県",
+    "city": "唐津市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s568",
+    "name": "天山多久温泉 TAQUA",
+    "prefecture": "佐賀県",
+    "city": "多久市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s569",
+    "name": "天然湧出温泉 佐賀ぽかぽか温泉",
+    "prefecture": "佐賀県",
+    "city": "佐賀市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s570",
+    "name": "嬉野八十八",
+    "prefecture": "佐賀県",
+    "city": "嬉野市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s571",
+    "name": "ONSEN＆SAUNA YUKULU",
+    "prefecture": "長崎県",
+    "city": "長崎市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s572",
+    "name": "MINATO SAUNA",
+    "prefecture": "長崎県",
+    "city": "長崎市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s573",
+    "name": "Ark Land Spa（i+Land nagasaki）",
+    "prefecture": "長崎県",
+    "city": "長崎市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s574",
+    "name": "ハウステンボス温泉",
+    "prefecture": "長崎県",
+    "city": "佐世保市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s575",
+    "name": "川棚大崎温泉 しおさいの湯",
+    "prefecture": "長崎県",
+    "city": "東彼杵郡川棚町",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s576",
+    "name": "はさみ温泉 湯治楼",
+    "prefecture": "長崎県",
+    "city": "東彼杵郡波佐見町",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s577",
+    "name": "のんのこ温水センター",
+    "prefecture": "長崎県",
+    "city": "諫早市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s578",
+    "name": "いいもり月の丘温泉",
+    "prefecture": "長崎県",
+    "city": "諫早市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s579",
+    "name": "平戸たびら温泉 サムソンホテル",
+    "prefecture": "長崎県",
+    "city": "平戸市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s580",
+    "name": "嘉島湯元水春",
+    "prefecture": "熊本県",
+    "city": "上益城郡嘉島町",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s581",
+    "name": "湯屋 水禅",
+    "prefecture": "熊本県",
+    "city": "熊本市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "熱め"
+    ]
+  },
+  {
+    "id": "s582",
+    "name": "城南天然温泉 かたるの森",
+    "prefecture": "熊本県",
+    "city": "熊本市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "自然"
+    ]
+  },
+  {
+    "id": "s583",
+    "name": "下大谷温泉 大谷の湯",
+    "prefecture": "熊本県",
+    "city": "菊池郡菊陽町",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s584",
+    "name": "菊陽温泉 さんさんの湯",
+    "prefecture": "熊本県",
+    "city": "菊池郡菊陽町",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "マイルド"
+    ]
+  },
+  {
+    "id": "s585",
+    "name": "ピースフル優祐悠",
+    "prefecture": "熊本県",
+    "city": "熊本市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "熱め",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s586",
+    "name": "阿蘇坊中温泉 夢の湯",
+    "prefecture": "熊本県",
+    "city": "阿蘇市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s587",
+    "name": "天草下田温泉 望洋閣",
+    "prefecture": "熊本県",
+    "city": "天草市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然"
+    ]
+  },
+  {
+    "id": "s588",
+    "name": "火の山温泉 どんどこ湯",
+    "prefecture": "熊本県",
+    "city": "阿蘇郡南阿蘇村",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "自然"
+    ]
+  },
+  {
+    "id": "s589",
+    "name": "別府鉄輪温泉 やまなみの湯",
+    "prefecture": "大分県",
+    "city": "別府市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s590",
+    "name": "CITY SPA てんくう",
+    "prefecture": "大分県",
+    "city": "大分市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s591",
+    "name": "大分サウナ",
+    "prefecture": "大分県",
+    "city": "大分市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "水風呂キンキン",
+      "静か"
+    ]
+  },
+  {
+    "id": "s592",
+    "name": "AMANEK BEPPU YULA-RE",
+    "prefecture": "大分県",
+    "city": "別府市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s593",
+    "name": "湯布院プライベートサウナ＆温泉 NOGIKU",
+    "prefecture": "大分県",
+    "city": "由布市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s594",
+    "name": "八面山金色温泉",
+    "prefecture": "大分県",
+    "city": "中津市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s595",
+    "name": "ゆふいん山水館",
+    "prefecture": "大分県",
+    "city": "由布市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s596",
+    "name": "別府八湯 御宿 野乃別府",
+    "prefecture": "大分県",
+    "city": "別府市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s597",
+    "name": "CHILL BUCKS SAUNA",
+    "prefecture": "大分県",
+    "city": "中津市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s598",
+    "name": "温泉施設「松泉宮」",
+    "prefecture": "宮崎県",
+    "city": "宮崎市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s599",
+    "name": "kodomonokuni SAUNA PARK",
+    "prefecture": "宮崎県",
+    "city": "宮崎市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "マイルド",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s600",
+    "name": "タノサウナ 田野蒸気浴",
+    "prefecture": "宮崎県",
+    "city": "宮崎市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s601",
+    "name": "NEST SAUNA",
+    "prefecture": "宮崎県",
+    "city": "宮崎市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s602",
+    "name": "かかしの里ゆぽっぽ",
+    "prefecture": "宮崎県",
+    "city": "都城市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系",
+      "静か"
+    ]
+  },
+  {
+    "id": "s603",
+    "name": "観音さくらの里",
+    "prefecture": "宮崎県",
+    "city": "都城市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s604",
+    "name": "青井岳温泉",
+    "prefecture": "宮崎県",
+    "city": "都城市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s605",
+    "name": "幸福温泉 Happy you",
+    "prefecture": "宮崎県",
+    "city": "都城市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s606",
+    "name": "すきむらんど温泉かじかの湯",
+    "prefecture": "宮崎県",
+    "city": "小林市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s607",
+    "name": "Totonou ShinRin Sauna",
+    "prefecture": "宮崎県",
+    "city": "西諸県郡高原町",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s608",
+    "name": "FAV LUX 鹿児島天文館",
+    "prefecture": "鹿児島県",
+    "city": "鹿児島市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s609",
+    "name": "繋がるサウナ THE BARREL",
+    "prefecture": "鹿児島県",
+    "city": "鹿児島市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s610",
+    "name": "プライベートサウナ moimoi",
+    "prefecture": "鹿児島県",
+    "city": "鹿児島市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s611",
+    "name": "霧島ホテル",
+    "prefecture": "鹿児島県",
+    "city": "霧島市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s612",
+    "name": "鹿児島サンロイヤルホテル",
+    "prefecture": "鹿児島県",
+    "city": "鹿児島市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s613",
+    "name": "さくらじま白浜温泉センター",
+    "prefecture": "鹿児島県",
+    "city": "鹿児島市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s614",
+    "name": "いぶすき秀水園",
+    "prefecture": "鹿児島県",
+    "city": "指宿市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s615",
+    "name": "薩摩黒温泉 山華",
+    "prefecture": "鹿児島県",
+    "city": "鹿児島市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s616",
+    "name": "マリンピア喜入",
+    "prefecture": "鹿児島県",
+    "city": "鹿児島市",
+    "region": "九州・沖縄",
+    "isCustom": false
+  },
+  {
+    "id": "s617",
+    "name": "鹿児島温泉 時之栖",
+    "prefecture": "鹿児島県",
+    "city": "鹿児島市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s618",
+    "name": "市来ふれあい温泉センター",
+    "prefecture": "鹿児島県",
+    "city": "いちき串木野市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s619",
+    "name": "霧島国際ホテル",
+    "prefecture": "鹿児島県",
+    "city": "霧島市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s620",
+    "name": "HOTEL SANSUI NAHA 琉球温泉 波之上の湯",
+    "prefecture": "沖縄県",
+    "city": "那覇市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s621",
+    "name": "サウスゲートホテル沖縄",
+    "prefecture": "沖縄県",
+    "city": "那覇市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s622",
+    "name": "CABIN&HOTEL ReTIME",
+    "prefecture": "沖縄県",
+    "city": "那覇市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s623",
+    "name": "レクー沖縄北谷スパ＆リゾート",
+    "prefecture": "沖縄県",
+    "city": "中頭郡北谷町",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "マイルド",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s624",
+    "name": "ルネッサンス リゾート オキナワ",
+    "prefecture": "沖縄県",
+    "city": "国頭郡恩納村",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s625",
+    "name": "ホテルモントレ沖縄 スパ＆リゾート",
+    "prefecture": "沖縄県",
+    "city": "国頭郡恩納村",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s626",
+    "name": "シェラトン沖縄サンマリーナリゾート",
+    "prefecture": "沖縄県",
+    "city": "国頭郡恩納村",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s627",
+    "name": "ザ・ブセナテラス",
+    "prefecture": "沖縄県",
+    "city": "名護市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s628",
+    "name": "さふぃスパ沖縄（ラグナガーデンホテル）",
+    "prefecture": "沖縄県",
+    "city": "宜野湾市",
+    "region": "九州・沖縄",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ",
+      "外気浴",
+      "水風呂キンキン"
     ]
   }
 ]
