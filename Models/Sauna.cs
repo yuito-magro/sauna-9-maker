@@ -11,4 +11,11 @@ public sealed class Sauna
 
     /// <summary>利用者が自由追加した施設かどうか（初期リストは false）。</summary>
     public bool IsCustom { get; set; }
+
+    /// <summary>
+    /// 好み診断用の特徴タグ（例: 熱め、ロウリュ、外気浴、スーパー銭湯）。
+    /// 公式サイト等の公開情報で確認できた特徴だけを付ける。未確認の施設は空。
+    /// 自由追加・共有URL・localStorageでは使わないため、既存データには影響しない。
+    /// </summary>
+    public List<string> Tags { get; set; } = new();
 }

@@ -237,7 +237,10 @@
     "prefecture": "滋賀県",
     "city": "大津市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
   },
   {
     "id": "s031",
@@ -245,7 +248,12 @@
     "prefecture": "滋賀県",
     "city": "大津市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "水風呂キンキン",
+      "外気浴"
+    ]
   },
   {
     "id": "s032",
@@ -261,7 +269,11 @@
     "prefecture": "京都府",
     "city": "京都市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "銭湯",
+      "レトロ"
+    ]
   },
   {
     "id": "s034",
@@ -269,7 +281,11 @@
     "prefecture": "大阪府",
     "city": "大阪市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース"
+    ]
   },
   {
     "id": "s035",
@@ -277,7 +293,11 @@
     "prefecture": "大阪府",
     "city": "大阪市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s036",
@@ -285,7 +305,10 @@
     "prefecture": "兵庫県",
     "city": "神戸市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s037",
@@ -293,7 +316,12 @@
     "prefecture": "奈良県",
     "city": "天理市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s038",
@@ -301,7 +329,11 @@
     "prefecture": "和歌山県",
     "city": "和歌山市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "マイルド",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s039",
@@ -853,7 +885,12 @@
     "prefecture": "滋賀県",
     "city": "草津市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "ロウリュ",
+      "外気浴"
+    ]
   },
   {
     "id": "s108",
@@ -861,7 +898,14 @@
     "prefecture": "滋賀県",
     "city": "守山市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "ロウリュ",
+      "外気浴",
+      "熱め",
+      "水風呂キンキン"
+    ]
   },
   {
     "id": "s109",
@@ -885,7 +929,10 @@
     "prefecture": "京都府",
     "city": "京都市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s112",
@@ -893,7 +940,12 @@
     "prefecture": "京都府",
     "city": "京都市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "外気浴"
+    ]
   },
   {
     "id": "s113",
@@ -901,7 +953,12 @@
     "prefecture": "大阪府",
     "city": "大阪市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "水風呂キンキン"
+    ]
   },
   {
     "id": "s114",
@@ -909,7 +966,10 @@
     "prefecture": "大阪府",
     "city": "東大阪市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
   },
   {
     "id": "s115",
@@ -917,7 +977,11 @@
     "prefecture": "大阪府",
     "city": "大阪市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s116",
@@ -925,7 +989,10 @@
     "prefecture": "兵庫県",
     "city": "神戸市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
   },
   {
     "id": "s117",
@@ -933,7 +1000,10 @@
     "prefecture": "兵庫県",
     "city": "姫路市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース"
+    ]
   },
   {
     "id": "s118",
@@ -1270,5 +1340,840 @@
     "city": "南城市",
     "region": "九州・沖縄",
     "isCustom": false
+  },
+  {
+    "id": "s160",
+    "name": "大津温泉 おふろcaféびわこ座",
+    "prefecture": "滋賀県",
+    "city": "大津市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s161",
+    "name": "北近江リゾート 天然温泉 北近江の湯",
+    "prefecture": "滋賀県",
+    "city": "長浜市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s162",
+    "name": "8Seas Sauna HIRA",
+    "prefecture": "滋賀県",
+    "city": "大津市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s163",
+    "name": "DOGA SAUNA",
+    "prefecture": "滋賀県",
+    "city": "犬上郡多賀町",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s164",
+    "name": "BIWAKO SAUNA",
+    "prefecture": "滋賀県",
+    "city": "蒲生郡日野町",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s165",
+    "name": "永源寺温泉 八風の湯",
+    "prefecture": "滋賀県",
+    "city": "東近江市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s166",
+    "name": "くつき温泉てんくう",
+    "prefecture": "滋賀県",
+    "city": "高島市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s167",
+    "name": "宝船温泉 湯元ことぶき",
+    "prefecture": "滋賀県",
+    "city": "高島市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s168",
+    "name": "CAMMA",
+    "prefecture": "滋賀県",
+    "city": "大津市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s169",
+    "name": "BARE HAUS",
+    "prefecture": "滋賀県",
+    "city": "長浜市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s170",
+    "name": "サウナ＆カプセルホテル ルーマプラザ",
+    "prefecture": "京都府",
+    "city": "京都市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "マイルド",
+      "ロウリュ",
+      "外気浴",
+      "水風呂キンキン",
+      "水風呂やさしめ"
+    ]
+  },
+  {
+    "id": "s171",
+    "name": "スッカマ 源氏の湯",
+    "prefecture": "京都府",
+    "city": "相楽郡精華町",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s172",
+    "name": "誠の湯",
+    "prefecture": "京都府",
+    "city": "京都市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ロウリュ",
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s173",
+    "name": "SPA＆HOTEL水春 松井山手",
+    "prefecture": "京都府",
+    "city": "京田辺市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s174",
+    "name": "ぬかとゆげ",
+    "prefecture": "京都府",
+    "city": "京丹後市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "水風呂キンキン"
+    ]
+  },
+  {
+    "id": "s175",
+    "name": "福知山温泉 養老の湯",
+    "prefecture": "京都府",
+    "city": "福知山市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s176",
+    "name": "ASOBIYUKU 京都るり渓温泉",
+    "prefecture": "京都府",
+    "city": "南丹市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s177",
+    "name": "たかお温泉 光の湯",
+    "prefecture": "京都府",
+    "city": "舞鶴市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s178",
+    "name": "銀水湯",
+    "prefecture": "京都府",
+    "city": "京都市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s179",
+    "name": "トロン温泉稲荷湯",
+    "prefecture": "京都府",
+    "city": "京都市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s180",
+    "name": "鶴見緑地湯元 水春",
+    "prefecture": "大阪府",
+    "city": "大阪市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s181",
+    "name": "箕面湯元 水春",
+    "prefecture": "大阪府",
+    "city": "箕面市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s182",
+    "name": "天然温泉 延羽の湯 本店 羽曳野",
+    "prefecture": "大阪府",
+    "city": "羽曳野市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ロウリュ",
+      "アウフグース",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s183",
+    "name": "天然温泉 ひなたの湯",
+    "prefecture": "大阪府",
+    "city": "大阪市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "マイルド",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s184",
+    "name": "天然温泉 ひなたの湯 大阪ユニバーサルベイサイド",
+    "prefecture": "大阪府",
+    "city": "大阪市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "外気浴",
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s185",
+    "name": "ユートピア白玉温泉",
+    "prefecture": "大阪府",
+    "city": "大阪市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "水風呂キンキン",
+      "外気浴",
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s186",
+    "name": "源気温泉 八尾おゆば",
+    "prefecture": "大阪府",
+    "city": "八尾市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s187",
+    "name": "りんくうの湯",
+    "prefecture": "大阪府",
+    "city": "泉佐野市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s188",
+    "name": "蔵前温泉 さらさのゆ",
+    "prefecture": "大阪府",
+    "city": "堺市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s189",
+    "name": "極楽湯 茨木店",
+    "prefecture": "大阪府",
+    "city": "茨木市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s190",
+    "name": "天然露天温泉 スパスミノエ",
+    "prefecture": "大阪府",
+    "city": "大阪市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s191",
+    "name": "SPA専 太平のゆ",
+    "prefecture": "兵庫県",
+    "city": "神戸市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s192",
+    "name": "ジェームス山天然温泉 月の湯舟",
+    "prefecture": "兵庫県",
+    "city": "神戸市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s193",
+    "name": "湯～モアリゾート太山寺温泉なでしこの湯",
+    "prefecture": "兵庫県",
+    "city": "神戸市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s194",
+    "name": "有馬街道温泉すずらんの湯",
+    "prefecture": "兵庫県",
+    "city": "神戸市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s195",
+    "name": "つかしん天然温泉 湯の華廊",
+    "prefecture": "兵庫県",
+    "city": "尼崎市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s196",
+    "name": "神戸ハーバーランド温泉 万葉倶楽部",
+    "prefecture": "兵庫県",
+    "city": "神戸市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s197",
+    "name": "三田天然温泉 寿ノ湯",
+    "prefecture": "兵庫県",
+    "city": "三田市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s198",
+    "name": "スーパー銭湯 花の湯 姫路飾磨店",
+    "prefecture": "兵庫県",
+    "city": "姫路市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s199",
+    "name": "天然温泉スパ＆サウナ awa awa KOBE",
+    "prefecture": "兵庫県",
+    "city": "神戸市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s200",
+    "name": "SPAキセラ川西",
+    "prefecture": "兵庫県",
+    "city": "川西市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s201",
+    "name": "潮芦屋温泉 SPA水春",
+    "prefecture": "兵庫県",
+    "city": "芦屋市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s202",
+    "name": "ほてい湯",
+    "prefecture": "奈良県",
+    "city": "奈良市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s203",
+    "name": "奈良ロイヤルホテル ラ・ロイヤル・スパ",
+    "prefecture": "奈良県",
+    "city": "奈良市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s204",
+    "name": "梅の郷月ヶ瀬温泉",
+    "prefecture": "奈良県",
+    "city": "奈良市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s205",
+    "name": "ゆららの湯 押熊店",
+    "prefecture": "奈良県",
+    "city": "奈良市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s206",
+    "name": "JWマリオット・ホテル奈良",
+    "prefecture": "奈良県",
+    "city": "奈良市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s207",
+    "name": "GLAMPING GATE 奈良",
+    "prefecture": "奈良県",
+    "city": "奈良市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s208",
+    "name": "あすかの湯",
+    "prefecture": "奈良県",
+    "city": "橿原市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s209",
+    "name": "グランドメルキュール奈良橿原",
+    "prefecture": "奈良県",
+    "city": "橿原市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s210",
+    "name": "御所宝湯",
+    "prefecture": "奈良県",
+    "city": "御所市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s211",
+    "name": "信貴の湯",
+    "prefecture": "奈良県",
+    "city": "生駒郡三郷町",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s212",
+    "name": "ume, yamazoe",
+    "prefecture": "奈良県",
+    "city": "山辺郡山添村",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系",
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s213",
+    "name": "みつえ温泉 姫石の湯",
+    "prefecture": "奈良県",
+    "city": "宇陀郡御杖村",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s214",
+    "name": "下北山温泉 きなりの湯",
+    "prefecture": "奈良県",
+    "city": "吉野郡下北山村",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s215",
+    "name": "サウナ＆グランピング ととのい",
+    "prefecture": "奈良県",
+    "city": "吉野郡黒滝村",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s216",
+    "name": "Camp Base Kadojin",
+    "prefecture": "奈良県",
+    "city": "吉野郡天川村",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s217",
+    "name": "幸福湯",
+    "prefecture": "和歌山県",
+    "city": "和歌山市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "銭湯",
+      "レトロ"
+    ]
+  },
+  {
+    "id": "s218",
+    "name": "スーパー銭湯ユーバス和歌山店",
+    "prefecture": "和歌山県",
+    "city": "和歌山市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s219",
+    "name": "紀州黒潮温泉",
+    "prefecture": "和歌山県",
+    "city": "和歌山市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s220",
+    "name": "和みサウナ",
+    "prefecture": "和歌山県",
+    "city": "和歌山市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s221",
+    "name": "極楽温泉 幸の湯",
+    "prefecture": "和歌山県",
+    "city": "岩出市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s222",
+    "name": "高野口乃湯",
+    "prefecture": "和歌山県",
+    "city": "橋本市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s223",
+    "name": "紀の川三笠館",
+    "prefecture": "和歌山県",
+    "city": "紀の川市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "自然系",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s224",
+    "name": "美里の湯 かじか荘",
+    "prefecture": "和歌山県",
+    "city": "海草郡紀美野町",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系",
+      "静か"
+    ]
+  },
+  {
+    "id": "s225",
+    "name": "有田川温泉 光の湯",
+    "prefecture": "和歌山県",
+    "city": "有田市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s226",
+    "name": "二ノ丸温泉",
+    "prefecture": "和歌山県",
+    "city": "有田郡湯浅町",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s227",
+    "name": "湯浅温泉 湯浅城",
+    "prefecture": "和歌山県",
+    "city": "有田郡湯浅町",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s228",
+    "name": "野天風呂 宝の湯",
+    "prefecture": "和歌山県",
+    "city": "御坊市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s229",
+    "name": "季楽里龍神",
+    "prefecture": "和歌山県",
+    "city": "田辺市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s230",
+    "name": "リヴァージュ・スパひきがわ",
+    "prefecture": "和歌山県",
+    "city": "西牟婁郡白浜町",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s231",
+    "name": "SHIRAHAMA KEY TERRACE HOTEL SEAMORE",
+    "prefecture": "和歌山県",
+    "city": "西牟婁郡白浜町",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s232",
+    "name": "Sauna Aalto",
+    "prefecture": "和歌山県",
+    "city": "西牟婁郡白浜町",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s233",
+    "name": "禅サウナ in Temple Camp 大泰寺",
+    "prefecture": "和歌山県",
+    "city": "東牟婁郡那智勝浦町",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
   }
 ]
