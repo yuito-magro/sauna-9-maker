@@ -398,15 +398,11 @@
     "prefecture": "鳥取県",
     "city": "米子市",
     "region": "中国",
-    "isCustom": false
-  },
-  {
-    "id": "s040",
-    "name": "ひかわ美人の湯",
-    "prefecture": "島根県",
-    "city": "出雲市",
-    "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s041",
@@ -414,7 +410,12 @@
     "prefecture": "岡山県",
     "city": "岡山市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "水風呂キンキン",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s042",
@@ -430,7 +431,12 @@
     "prefecture": "山口県",
     "city": "周南市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ",
+      "外気浴"
+    ]
   },
   {
     "id": "s044",
@@ -438,15 +444,11 @@
     "prefecture": "徳島県",
     "city": "徳島市",
     "region": "四国",
-    "isCustom": false
-  },
-  {
-    "id": "s045",
-    "name": "仏生山温泉 天平湯",
-    "prefecture": "香川県",
-    "city": "高松市",
-    "region": "四国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "外気浴"
+    ]
   },
   {
     "id": "s046",
@@ -454,7 +456,16 @@
     "prefecture": "愛媛県",
     "city": "松山市",
     "region": "四国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ロウリュ",
+      "アウフグース",
+      "外気浴",
+      "水風呂キンキン",
+      "水風呂やさしめ",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s047",
@@ -462,7 +473,10 @@
     "prefecture": "高知県",
     "city": "高知市",
     "region": "四国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s048",
@@ -1199,7 +1213,11 @@
     "prefecture": "鳥取県",
     "city": "鳥取市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s125",
@@ -1231,7 +1249,11 @@
     "prefecture": "岡山県",
     "city": "玉野市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "自然"
+    ]
   },
   {
     "id": "s129",
@@ -1239,7 +1261,10 @@
     "prefecture": "岡山県",
     "city": "岡山市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
   },
   {
     "id": "s130",
@@ -1247,7 +1272,11 @@
     "prefecture": "広島県",
     "city": "広島市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s131",
@@ -1255,7 +1284,12 @@
     "prefecture": "広島県",
     "city": "福山市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "外気浴",
+      "アウフグース"
+    ]
   },
   {
     "id": "s132",
@@ -1263,7 +1297,11 @@
     "prefecture": "山口県",
     "city": "山口市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "外気浴"
+    ]
   },
   {
     "id": "s133",
@@ -1271,7 +1309,11 @@
     "prefecture": "山口県",
     "city": "防府市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "外気浴"
+    ]
   },
   {
     "id": "s134",
@@ -1279,7 +1321,11 @@
     "prefecture": "徳島県",
     "city": "徳島市",
     "region": "四国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "外気浴"
+    ]
   },
   {
     "id": "s135",
@@ -1287,7 +1333,10 @@
     "prefecture": "徳島県",
     "city": "阿南市",
     "region": "四国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
   },
   {
     "id": "s136",
@@ -1295,7 +1344,11 @@
     "prefecture": "香川県",
     "city": "高松市",
     "region": "四国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s137",
@@ -1311,7 +1364,13 @@
     "prefecture": "愛媛県",
     "city": "松山市",
     "region": "四国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "水風呂キンキン",
+      "静か"
+    ]
   },
   {
     "id": "s139",
@@ -1319,7 +1378,12 @@
     "prefecture": "愛媛県",
     "city": "今治市",
     "region": "四国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "水風呂キンキン",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s140",
@@ -4501,6 +4565,1049 @@
     "region": "東北",
     "isCustom": false,
     "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s427",
+    "name": "GOOD BLESS GARDEN SAUNA & STAY",
+    "prefecture": "鳥取県",
+    "city": "米子市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s428",
+    "name": "日帰り温泉 オーシャン",
+    "prefecture": "鳥取県",
+    "city": "米子市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s429",
+    "name": "湧くわく天然温泉 ラピスパ",
+    "prefecture": "鳥取県",
+    "city": "米子市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s430",
+    "name": "淀江ゆめ温泉 白鳳の里",
+    "prefecture": "鳥取県",
+    "city": "米子市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s431",
+    "name": "吉岡温泉会館 一ノ湯",
+    "prefecture": "鳥取県",
+    "city": "鳥取市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s432",
+    "name": "関金温泉 せきがね湯命館",
+    "prefecture": "鳥取県",
+    "city": "倉吉市",
+    "region": "中国",
+    "isCustom": false
+  },
+  {
+    "id": "s433",
+    "name": "Nature Sauna",
+    "prefecture": "鳥取県",
+    "city": "東伯郡琴浦町",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "静か",
+      "自然系",
+      "自然"
+    ]
+  },
+  {
+    "id": "s434",
+    "name": "湯谷荘",
+    "prefecture": "鳥取県",
+    "city": "鳥取市",
+    "region": "中国",
+    "isCustom": false
+  },
+  {
+    "id": "s435",
+    "name": "皆生グランドホテル天水",
+    "prefecture": "鳥取県",
+    "city": "米子市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s436",
+    "name": "華水亭",
+    "prefecture": "鳥取県",
+    "city": "米子市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s437",
+    "name": "天然温泉 湯屋天神",
+    "prefecture": "島根県",
+    "city": "松江市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s438",
+    "name": "ホテル一畑",
+    "prefecture": "島根県",
+    "city": "松江市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s439",
+    "name": "suomi",
+    "prefecture": "島根県",
+    "city": "松江市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "自然"
+    ]
+  },
+  {
+    "id": "s440",
+    "name": "鹿島 多久の湯",
+    "prefecture": "島根県",
+    "city": "松江市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s441",
+    "name": "天然温泉の湯 四季荘",
+    "prefecture": "島根県",
+    "city": "出雲市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然"
+    ]
+  },
+  {
+    "id": "s442",
+    "name": "サウナリゾートオリエンタル出雲",
+    "prefecture": "島根県",
+    "city": "出雲市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s443",
+    "name": "木次健康温泉センター おろち湯ったり館",
+    "prefecture": "島根県",
+    "city": "雲南市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s444",
+    "name": "リフレパークきんたの里",
+    "prefecture": "島根県",
+    "city": "浜田市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s445",
+    "name": "道の駅 津和野温泉なごみの里",
+    "prefecture": "島根県",
+    "city": "鹿足郡津和野町",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s446",
+    "name": "一畑山コテージ",
+    "prefecture": "島根県",
+    "city": "出雲市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "静か",
+      "自然",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s447",
+    "name": "SPA&Wellnessぽかぽか",
+    "prefecture": "岡山県",
+    "city": "岡山市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s448",
+    "name": "瀬戸大橋温泉 やま幸",
+    "prefecture": "岡山県",
+    "city": "倉敷市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s449",
+    "name": "瀬戸大橋スパリゾート",
+    "prefecture": "岡山県",
+    "city": "倉敷市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s450",
+    "name": "極楽の里 えびす乃ゆ 河辺店",
+    "prefecture": "岡山県",
+    "city": "津山市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s451",
+    "name": "湯郷鷺温泉館",
+    "prefecture": "岡山県",
+    "city": "美作市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "水風呂キンキン"
+    ]
+  },
+  {
+    "id": "s452",
+    "name": "大芦高原温泉 雲海",
+    "prefecture": "岡山県",
+    "city": "美作市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "マイルド",
+      "水風呂やさしめ",
+      "外気浴",
+      "自然"
+    ]
+  },
+  {
+    "id": "s453",
+    "name": "kobatoisa cafe&sauna",
+    "prefecture": "岡山県",
+    "city": "美作市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "マイルド",
+      "水風呂やさしめ",
+      "ロウリュ",
+      "外気浴",
+      "自然"
+    ]
+  },
+  {
+    "id": "s454",
+    "name": "ホテル作州武蔵",
+    "prefecture": "岡山県",
+    "city": "美作市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "マイルド",
+      "水風呂キンキン",
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s455",
+    "name": "湯郷グランドホテル",
+    "prefecture": "岡山県",
+    "city": "美作市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s456",
+    "name": "リゾートイン湯郷",
+    "prefecture": "岡山県",
+    "city": "美作市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "水風呂やさしめ",
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s457",
+    "name": "宇品天然温泉ほの湯",
+    "prefecture": "広島県",
+    "city": "広島市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s458",
+    "name": "スパシーレ祇園",
+    "prefecture": "広島県",
+    "city": "広島市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s459",
+    "name": "アジアンリゾート・スパ シーレ",
+    "prefecture": "広島県",
+    "city": "安芸郡坂町",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s460",
+    "name": "スーパー銭湯 ゆ〜ぽっぽ",
+    "prefecture": "広島県",
+    "city": "広島市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s461",
+    "name": "天然温泉コロナの湯 福山店",
+    "prefecture": "広島県",
+    "city": "福山市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s462",
+    "name": "満天の湯 可部店",
+    "prefecture": "広島県",
+    "city": "広島市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯",
+      "静か"
+    ]
+  },
+  {
+    "id": "s463",
+    "name": "天然温泉ホットカモ",
+    "prefecture": "広島県",
+    "city": "東広島市",
+    "region": "中国",
+    "isCustom": false
+  },
+  {
+    "id": "s464",
+    "name": "かまがり温泉やすらぎの館",
+    "prefecture": "広島県",
+    "city": "呉市",
+    "region": "中国",
+    "isCustom": false
+  },
+  {
+    "id": "s465",
+    "name": "尾道平原温泉 ぽっぽの湯",
+    "prefecture": "広島県",
+    "city": "尾道市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s466",
+    "name": "君田温泉 森の泉",
+    "prefecture": "広島県",
+    "city": "三次市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然"
+    ]
+  },
+  {
+    "id": "s467",
+    "name": "神辺天然温泉 ぐらんの湯",
+    "prefecture": "広島県",
+    "city": "福山市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s468",
+    "name": "楠こもれびの郷 くすくすの湯",
+    "prefecture": "山口県",
+    "city": "宇部市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s469",
+    "name": "亀の井ホテル せとうち光",
+    "prefecture": "山口県",
+    "city": "光市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s470",
+    "name": "山水園 翠山の湯",
+    "prefecture": "山口県",
+    "city": "山口市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴",
+      "自然"
+    ]
+  },
+  {
+    "id": "s471",
+    "name": "湧く和来～温泉＆フィットネス～",
+    "prefecture": "山口県",
+    "city": "下関市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s472",
+    "name": "くだまつ健康パーク",
+    "prefecture": "山口県",
+    "city": "下松市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s473",
+    "name": "天然温泉 和楽の湯 下関せいりゅう",
+    "prefecture": "山口県",
+    "city": "下関市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s474",
+    "name": "上関海峡温泉 鳩子の湯",
+    "prefecture": "山口県",
+    "city": "熊毛郡上関町",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s475",
+    "name": "フレスパランド カッタの湯",
+    "prefecture": "山口県",
+    "city": "宇部市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s476",
+    "name": "源泉の宿 萩本陣",
+    "prefecture": "山口県",
+    "city": "萩市",
+    "region": "中国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴",
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s477",
+    "name": "ふいご温泉",
+    "prefecture": "徳島県",
+    "city": "吉野川市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然"
+    ]
+  },
+  {
+    "id": "s478",
+    "name": "天然温泉 御所の郷",
+    "prefecture": "徳島県",
+    "city": "阿波市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s479",
+    "name": "神山温泉 いやしの湯",
+    "prefecture": "徳島県",
+    "city": "名西郡神山町",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "ホテル・旅館",
+      "自然"
+    ]
+  },
+  {
+    "id": "s480",
+    "name": "あせび温泉やすらぎの郷",
+    "prefecture": "徳島県",
+    "city": "板野郡板野町",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s481",
+    "name": "アオアヲ ナルト リゾート",
+    "prefecture": "徳島県",
+    "city": "鳴門市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s482",
+    "name": "つるぎの湯 大桜",
+    "prefecture": "徳島県",
+    "city": "美馬市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然"
+    ]
+  },
+  {
+    "id": "s483",
+    "name": "ホテルサンルート徳島（天然温泉 びざんの湯）",
+    "prefecture": "徳島県",
+    "city": "徳島市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s484",
+    "name": "HOTEL RIVIERA ししくい",
+    "prefecture": "徳島県",
+    "city": "海部郡海陽町",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s485",
+    "name": "新祖谷温泉 ホテルかずら橋",
+    "prefecture": "徳島県",
+    "city": "三好市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴",
+      "自然"
+    ]
+  },
+  {
+    "id": "s486",
+    "name": "しおはまの湯 四国健康村",
+    "prefecture": "香川県",
+    "city": "綾歌郡宇多津町",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s487",
+    "name": "香南楽湯",
+    "prefecture": "香川県",
+    "city": "高松市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s488",
+    "name": "スーパー銭湯 あかね温泉",
+    "prefecture": "香川県",
+    "city": "高松市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s489",
+    "name": "琴弾廻廊",
+    "prefecture": "香川県",
+    "city": "観音寺市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s490",
+    "name": "じゃこ丸パーク津田（国民宿舎松琴閣クアパーク津田）",
+    "prefecture": "香川県",
+    "city": "さぬき市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s491",
+    "name": "湯元こんぴら温泉華の湯 紅梅亭",
+    "prefecture": "香川県",
+    "city": "仲多度郡琴平町",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s492",
+    "name": "春日なごみの湯 湯楽温泉",
+    "prefecture": "香川県",
+    "city": "高松市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s493",
+    "name": "庵治ほっとぴあん",
+    "prefecture": "香川県",
+    "city": "高松市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s494",
+    "name": "サウナ＆カプセル ゴールデンタイム高松",
+    "prefecture": "香川県",
+    "city": "高松市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s495",
+    "name": "エピアみかど",
+    "prefecture": "香川県",
+    "city": "仲多度郡まんのう町",
+    "region": "四国",
+    "isCustom": false
+  },
+  {
+    "id": "s496",
+    "name": "たかのこの湯",
+    "prefecture": "愛媛県",
+    "city": "松山市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s497",
+    "name": "見奈良天然温泉 利楽",
+    "prefecture": "愛媛県",
+    "city": "東温市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s498",
+    "name": "南道後温泉 ていれぎの湯",
+    "prefecture": "愛媛県",
+    "city": "松山市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s499",
+    "name": "SAUNA ALKU",
+    "prefecture": "愛媛県",
+    "city": "松山市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "マイルド",
+      "水風呂キンキン",
+      "ロウリュ",
+      "静か"
+    ]
+  },
+  {
+    "id": "s500",
+    "name": "さくらの湯",
+    "prefecture": "愛媛県",
+    "city": "東温市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s501",
+    "name": "宇和サウナ（宇和パークホテル）",
+    "prefecture": "愛媛県",
+    "city": "西予市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "水風呂キンキン",
+      "ロウリュ",
+      "外気浴",
+      "静か",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s502",
+    "name": "別子温泉～天空の湯～",
+    "prefecture": "愛媛県",
+    "city": "新居浜市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s503",
+    "name": "天然温泉かみとくの湯",
+    "prefecture": "愛媛県",
+    "city": "今治市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s504",
+    "name": "天然温泉 石手の湯 ドーミーイン松山",
+    "prefecture": "愛媛県",
+    "city": "松山市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s505",
+    "name": "星乃岡温泉 千湯館",
+    "prefecture": "愛媛県",
+    "city": "松山市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s506",
+    "name": "天然温泉 高知ぽかぽか温泉",
+    "prefecture": "高知県",
+    "city": "高知市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s507",
+    "name": "天然の湯 ながおか温泉",
+    "prefecture": "高知県",
+    "city": "南国市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s508",
+    "name": "たのたの温泉",
+    "prefecture": "高知県",
+    "city": "安芸郡田野町",
+    "region": "四国",
+    "isCustom": false
+  },
+  {
+    "id": "s509",
+    "name": "メルキュール高知土佐リゾート＆スパ",
+    "prefecture": "高知県",
+    "city": "安芸郡芸西村",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s510",
+    "name": "シレストむろと",
+    "prefecture": "高知県",
+    "city": "室戸市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s511",
+    "name": "四万十いやしの湯",
+    "prefecture": "高知県",
+    "city": "四万十市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s512",
+    "name": "高知黒潮ホテル（黒潮温泉 龍馬の湯）",
+    "prefecture": "高知県",
+    "city": "香南市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s513",
+    "name": "土佐佐賀温泉こぶしのさと",
+    "prefecture": "高知県",
+    "city": "幡多郡黒潮町",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s514",
+    "name": "OMO7高知 by 星野リゾート",
+    "prefecture": "高知県",
+    "city": "高知市",
+    "region": "四国",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
       "ホテル・旅館"
     ]
   }
