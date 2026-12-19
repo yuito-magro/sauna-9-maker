@@ -213,3 +213,35 @@ label input, label select { margin-top: 4px; color: var(--ink); }
 .share-actions .primary-button:disabled { opacity: 0.45; cursor: default; }
 .secondary-button { background: #fff; color: var(--accent); border: 1px solid var(--accent); }
 .share-url { margin-top: 10px; font-size: 0.85rem; color: var(--muted); }
+
+/* 好み診断 */
+.diag-heading { margin: 18px 0 8px; font-size: 1rem; }
+.diag-region { margin: 10px 0 4px; font-size: 0.8rem; font-weight: 700; color: var(--muted); }
+.chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--ink);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.9rem;
+}
+.chip:hover { border-color: var(--accent); }
+.chip-selected { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.question { margin-bottom: 12px; }
+.question-label { margin: 0 0 6px; font-weight: 700; font-size: 0.95rem; }
+.result-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.result-item {
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #fff;
+}
+.result-main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.result-name { font-weight: 700; }
+.result-reasons { margin: 4px 0 0; font-size: 0.85rem; color: var(--accent); }
+.result-reasons-unknown { color: var(--muted); }
+.result-swap { margin: 4px 0 0; font-size: 0.85rem; }
+.result-swap:disabled { opacity: 0.45; cursor: default; text-decoration: none; }

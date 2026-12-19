@@ -112,6 +112,100 @@
 </section>
 
 <section class="panel">
+    <h2>好み診断でおすすめ9つを出す</h2>
+    <p class="panel-note">行きたい都道府県と好みを選ぶと、その範囲で好みに合うサウナ9つを理由つきで提案します。特徴タグは公式サイト等の公開情報で確認できたものだけを使っています。男性専用・貸切などの営業形態は表示していないので、行く前に公式サイトで確認してください。</p>
+
+    <h3 class="diag-heading">1. 行きたい都道府県を選ぶ（複数OK）</h3>
+    @foreach (var region in Regions)
+    {
+        <p class="diag-region">@region</p>
+        <div class="chip-row">
+            @foreach (var prefecture in AllPrefectures.Where(p => PrefectureRegion[p] == region))
+            {
+                var pref = prefecture;
+                <button type="button" class="chip @(diagPrefs.Contains(pref) ? "chip-selected" : "")"
+                        aria-pressed="@diagPrefs.Contains(pref).ToString().ToLowerInvariant()"
+                        @onclick="() => ToggleDiagPref(pref)">@pref</button>
+            }
+        </div>
+    }
+    <p class="panel-note">
+        @if (diagPrefs.Count == 0)
+        {
+            <span>都道府県を1つ以上選んでください。</span>
+        }
+        else
+        {
+            <span>@string.Join("・", AllPrefectures.Where(p => diagPrefs.Contains(p))) の中から提案します。</span>
+            <button type="button" class="link-button" @onclick="() => diagPrefs.Clear()">選択をクリア</button>
+        }
+    </p>
+
+    <h3 class="diag-heading">2. 好みに答える</h3>
+    @foreach (var question in DiagQuestions)
+    {
+        var q = question;
+        <div class="question">
+            <p class="question-label">@q.Label</p>
+            <div class="chip-row">
+                @foreach (var option in q.Options)
+                {
+                    var opt = option;
+                    <button type="button" class="chip @(diagAnswers[q.Key] == opt.Value ? "chip-selected" : "")"
+                            aria-pressed="@(diagAnswers[q.Key] == opt.Value).ToString().ToLowerInvariant()"
+                            @onclick="() => diagAnswers[q.Key] = opt.Value">@opt.Label</button>
+                }
+            </div>
+        </div>
+    }
+
+    <button type="button" class="primary-button" disabled="@(diagPrefs.Count == 0 || !loaded)" @onclick="RunDiagnosis">
+        おすすめ9つを出す
+    </button>
+    @if (!string.IsNullOrWhiteSpace(diagMessage))
+    {
+        <p class="message" role="status">@diagMessage</p>
+    }
+
+    @if (diagResults.Count > 0)
+    {
+        <h3 class="diag-heading">3. おすすめの9つ</h3>
+        <ol class="result-list">
+            @for (var i = 0; i < diagResults.Count; i++)
+            {
+                var index = i;
+                var result = diagResults[index];
+                <li class="result-item">
+                    <div class="result-main">
+                        <span class="result-name">@(index + 1). @result.Sauna.Name</span>
+                        <span class="candidate-place">@result.Sauna.Prefecture@(string.IsNullOrWhiteSpace(result.Sauna.City) ? "" : $"・{result.Sauna.City}")</span>
+                    </div>
+                    @if (result.Reasons.Count > 0)
+                    {
+                        <p class="result-reasons">@string.Join("／", result.Reasons)</p>
+                    }
+                    else if (result.Sauna.Tags.Count == 0)
+                    {
+                        <p class="result-reasons result-reasons-unknown">特徴タグが未確認のため、好みとの一致は未確認です</p>
+                    }
+                    else
+                    {
+                        <p class="result-reasons result-reasons-unknown">選んだ好みと一致する確認済みの特徴はありませんでした</p>
+                    }
+                    <button type="button" class="link-button result-swap" disabled="@(diagReserve.Count == 0)"
+                            @onclick="() => SwapDiagResult(index)">次点候補と入れ替え</button>
+                </li>
+            }
+        </ol>
+        <div class="export-actions">
+            <button type="button" class="primary-button" @onclick="ApplyDiagnosis">この9つで作る</button>
+            <button type="button" class="primary-button secondary-button" @onclick="ClearDiagnosis">条件を変えてもう一度診断</button>
+        </div>
+        <p class="panel-note">「この9つで作る」を押すと上のグリッドに反映され、並び替え・PNG保存・URL共有・自動保存がそのまま使えます。</p>
+    }
+</section>
+
+<section class="panel">
     <h2>サウナを探して選ぶ</h2>
     <div class="filters">
         <label>
@@ -253,6 +347,74 @@
     private string customName = string.Empty;
     private string customPrefecture = "滋賀県";
     private string customCity = string.Empty;
+
+    // ---- 好み診断 ----
+    // 質問の選択肢の値（Value）は施設の特徴タグと対応する。
+    // 空文字は「こだわらない」。ロウリュだけはロウリュ／アウフグースのどちらかで一致とする。
+    private static readonly (string Key, string Label, (string Value, string Label)[] Options)[] DiagQuestions =
+    {
+        ("heat", "サウナ室の温度は？",
+            new[] { ("熱め", "熱め"), ("マイルド", "マイルド"), ("", "こだわらない") }),
+        ("water", "水風呂は？",
+            new[] { ("水風呂キンキン", "キンキン"), ("水風呂やさしめ", "やさしめ"), ("", "こだわらない") }),
+        ("loyly", "ロウリュ・アウフグースは？",
+            new[] { ("loyly", "欲しい"), ("", "こだわらない") }),
+        ("outdoor", "外気浴は？",
+            new[] { ("外気浴", "重視する"), ("", "こだわらない") }),
+        ("mood", "雰囲気の騒がしさは？",
+            new[] { ("静か", "静か"), ("にぎやか", "にぎやか"), ("", "こだわらない") }),
+        ("type", "施設タイプは？",
+            new[] { ("銭湯", "銭湯"), ("スーパー銭湯", "スーパー銭湯"), ("ホテル・旅館", "ホテル・旅館"), ("自然系", "自然系"), ("", "こだわらない") }),
+        ("atmosphere", "施設の雰囲気は？",
+            new[] { ("レトロ", "レトロ"), ("モダン", "モダン"), ("自然", "自然"), ("", "こだわらない") }),
+    };
+
+    // 好みと反対の特徴（あれば減点する）
+    private static readonly Dictionary<string, string> OppositeTags = new()
+    {
+        ["熱め"] = "マイルド",
+        ["マイルド"] = "熱め",
+        ["水風呂キンキン"] = "水風呂やさしめ",
+        ["水風呂やさしめ"] = "水風呂キンキン",
+        ["静か"] = "にぎやか",
+        ["にぎやか"] = "静か",
+    };
+
+    // 一致したときに表示する理由
+    private static readonly Dictionary<string, string> ReasonLabels = new()
+    {
+        ["熱め"] = "サウナ室が熱め",
+        ["マイルド"] = "サウナ室がマイルド",
+        ["水風呂キンキン"] = "水風呂がキンキン",
+        ["水風呂やさしめ"] = "水風呂がやさしめ",
+        ["外気浴"] = "外気浴あり",
+        ["静か"] = "静かな雰囲気",
+        ["にぎやか"] = "にぎやかな雰囲気",
+        ["銭湯"] = "銭湯",
+        ["スーパー銭湯"] = "スーパー銭湯",
+        ["ホテル・旅館"] = "ホテル・旅館",
+        ["自然系"] = "自然系の施設",
+        ["レトロ"] = "レトロな雰囲気",
+        ["モダン"] = "モダンな雰囲気",
+        ["自然"] = "自然な雰囲気",
+    };
+
+    private sealed class DiagResult
+    {
+        public required Sauna Sauna { get; init; }
+        public int Score { get; init; }
+        public List<string> Reasons { get; init; } = new();
+    }
+
+    private readonly HashSet<string> diagPrefs = new();
+    private readonly Dictionary<string, string> diagAnswers = new()
+    {
+        ["heat"] = "", ["water"] = "", ["loyly"] = "", ["outdoor"] = "",
+        ["mood"] = "", ["type"] = "", ["atmosphere"] = "",
+    };
+    private readonly List<DiagResult> diagResults = new();
+    private readonly List<DiagResult> diagReserve = new();
+    private string diagMessage = string.Empty;
 
     protected override async Task OnInitializedAsync()
     {
@@ -737,6 +899,156 @@
         {
             exporting = false;
         }
+    }
+
+    private void ToggleDiagPref(string prefecture)
+    {
+        if (!diagPrefs.Remove(prefecture))
+        {
+            diagPrefs.Add(prefecture);
+        }
+    }
+
+    // 回答と特徴タグの一致でスコア付けする。
+    // 一致 +10、反対の特徴 -4、確認済みタグの多さで最大 +5、タグなし -3。
+    private DiagResult ScoreForDiagnosis(Sauna sauna)
+    {
+        var score = Math.Min(sauna.Tags.Count, 5);
+        if (sauna.Tags.Count == 0)
+        {
+            score -= 3;
+        }
+        var reasons = new List<string>();
+        foreach (var answer in diagAnswers.Values)
+        {
+            if (string.IsNullOrEmpty(answer))
+            {
+                continue;
+            }
+            if (answer == "loyly")
+            {
+                var hasLoyly = sauna.Tags.Contains("ロウリュ");
+                var hasAufguss = sauna.Tags.Contains("アウフグース");
+                if (hasLoyly || hasAufguss)
+                {
+                    score += 10;
+                    if (hasLoyly && hasAufguss)
+                    {
+                        score += 4;
+                    }
+                    if (hasLoyly)
+                    {
+                        reasons.Add("ロウリュあり");
+                    }
+                    if (hasAufguss)
+                    {
+                        reasons.Add("アウフグースあり");
+                    }
+                }
+                continue;
+            }
+            if (sauna.Tags.Contains(answer))
+            {
+                score += 10;
+                reasons.Add(ReasonLabels[answer]);
+            }
+            else if (OppositeTags.TryGetValue(answer, out var opposite) &&
+                     sauna.Tags.Contains(opposite))
+            {
+                score -= 4;
+            }
+        }
+        return new DiagResult { Sauna = sauna, Score = score, Reasons = reasons };
+    }
+
+    private void RunDiagnosis()
+    {
+        diagResults.Clear();
+        diagReserve.Clear();
+        diagMessage = string.Empty;
+        if (diagPrefs.Count == 0)
+        {
+            diagMessage = "行きたい都道府県を1つ以上選んでください。";
+            return;
+        }
+        var ranked = candidates
+            .Where(s => !s.IsCustom && diagPrefs.Contains(s.Prefecture))
+            .Select(ScoreForDiagnosis)
+            .OrderByDescending(r => r.Score)
+            .ThenByDescending(r => r.Sauna.Tags.Count)
+            .ThenBy(r => r.Sauna.Name, StringComparer.Ordinal)
+            .ToList();
+        if (ranked.Count < 9)
+        {
+            diagMessage = $"選んだ都道府県の候補は{ranked.Count}件で、9件に足りません。都道府県を増やしてください。";
+            return;
+        }
+        // 同じ市区町村・同じ都道府県（複数選択時）に偏らないよう、
+        // すでに選んだ分だけ実効スコアを下げながら1件ずつ選ぶ。
+        var remaining = new List<DiagResult>(ranked);
+        while (diagResults.Count < 9 && remaining.Count > 0)
+        {
+            var best = remaining
+                .Select((r, i) => (Result: r, Index: i, Effective: r.Score
+                    - 6 * diagResults.Count(p => p.Sauna.City == r.Sauna.City && !string.IsNullOrEmpty(r.Sauna.City))
+                    - (diagPrefs.Count > 1 ? 2 * diagResults.Count(p => p.Sauna.Prefecture == r.Sauna.Prefecture) : 0)))
+                .OrderByDescending(x => x.Effective)
+                .ThenBy(x => x.Index)
+                .First().Result;
+            diagResults.Add(best);
+            remaining.Remove(best);
+        }
+        // 表示はスコア順にそろえる（分散のための選定順のまま出さない）
+        var ordered = diagResults
+            .OrderByDescending(r => r.Score)
+            .ThenByDescending(r => r.Sauna.Tags.Count)
+            .ThenBy(r => r.Sauna.Name, StringComparer.Ordinal)
+            .ToList();
+        diagResults.Clear();
+        diagResults.AddRange(ordered);
+        diagReserve.AddRange(remaining);
+        var answered = diagAnswers.Values.Count(v => !string.IsNullOrEmpty(v));
+        diagMessage = answered == 0
+            ? "好みはすべて「こだわらない」だったので、確認済みの特徴が多い順に提案しています。"
+            : "好みに合う順に9つ提案しました。気に入らないものは次点候補と入れ替えられます。";
+    }
+
+    private void SwapDiagResult(int index)
+    {
+        if (index < 0 || index >= diagResults.Count || diagReserve.Count == 0)
+        {
+            return;
+        }
+        var next = diagReserve[0];
+        diagReserve.RemoveAt(0);
+        diagResults[index] = next;
+        diagMessage = $"「{next.Sauna.Name}」に入れ替えました。";
+    }
+
+    private void ClearDiagnosis()
+    {
+        diagResults.Clear();
+        diagReserve.Clear();
+        diagMessage = "都道府県や好みを変えて、もう一度「おすすめ9つを出す」を押してください。";
+    }
+
+    private async Task ApplyDiagnosis()
+    {
+        if (diagResults.Count == 0)
+        {
+            return;
+        }
+        selected.Clear();
+        selected.AddRange(diagResults.Select(r => r.Sauna));
+        if (title.Trim() == "私を構成する9つのサウナ")
+        {
+            title = diagPrefs.Count == 1
+                ? $"{diagPrefs.Single()}で私に合う9つのサウナ"
+                : "私に合う9つのサウナ";
+        }
+        message = "おすすめの9つをグリッドに反映しました。並び替え・PNG保存・URL共有がそのまま使えます。";
+        InvalidatePng();
+        await SaveAsync();
     }
 
     private static string RegionClass(string region) => region switch
