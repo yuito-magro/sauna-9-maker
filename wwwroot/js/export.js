@@ -89,6 +89,17 @@ window.sauna9Export = {
                 ctx.globalAlpha = 1;
             }
 
+            // 「行った」「行きたい」バッジ（右上）
+            if (sauna && sauna.mark) {
+                ctx.font = "700 26px " + fontFamily;
+                var markWidth = ctx.measureText(sauna.mark).width + 36;
+                roundRect(ctx, x + tile - markWidth - 18, y + 16, markWidth, 44, 22);
+                ctx.fillStyle = "rgba(255, 255, 255, 0.92)";
+                ctx.fill();
+                ctx.fillStyle = "#1f2937";
+                ctx.fillText(sauna.mark, x + tile - markWidth / 2 - 18, y + 39);
+            }
+
             // 番号
             ctx.textAlign = "left";
             ctx.globalAlpha = 0.8;

@@ -30,6 +30,10 @@
                 var sauna = selected[index];
                 <div class="tile region-@RegionClass(sauna.Region)">
                     <span class="tile-number">@(index + 1)</span>
+                    @if (MarkOf(sauna) is not null)
+                    {
+                        <span class="tile-mark">@MarkLabel(sauna)</span>
+                    }
                     <span class="tile-name">@sauna.Name</span>
                     <span class="tile-place">@sauna.Prefecture@(string.IsNullOrWhiteSpace(sauna.City) ? "" : $"・{sauna.City}")</span>
                     <span class="tile-actions">
@@ -192,8 +196,16 @@
                     {
                         <p class="result-reasons result-reasons-unknown">選んだ好みと一致する確認済みの特徴はありませんでした</p>
                     }
-                    <button type="button" class="link-button result-swap" disabled="@(diagReserve.Count == 0)"
-                            @onclick="() => SwapDiagResult(index)">次点候補と入れ替え</button>
+                    <div class="mark-actions">
+                        <button type="button" class="mark-button @(MarkOf(result.Sauna) == "visited" ? "mark-visited" : "")"
+                                aria-pressed="@(MarkOf(result.Sauna) == "visited").ToString().ToLowerInvariant()"
+                                @onclick='async () => await ToggleMark(result.Sauna, "visited")'>行った</button>
+                        <button type="button" class="mark-button @(MarkOf(result.Sauna) == "want" ? "mark-want" : "")"
+                                aria-pressed="@(MarkOf(result.Sauna) == "want").ToString().ToLowerInvariant()"
+                                @onclick='async () => await ToggleMark(result.Sauna, "want")'>行きたい</button>
+                        <button type="button" class="link-button result-swap" disabled="@(diagReserve.Count == 0)"
+                                @onclick="() => SwapDiagResult(index)">次点候補と入れ替え</button>
+                    </div>
                 </li>
             }
         </ol>
@@ -232,6 +244,15 @@
                 }
             </select>
         </label>
+        <label>
+            行った／行きたい
+            <select @bind="markFilter">
+                <option value="">すべて</option>
+                <option value="visited">行った</option>
+                <option value="want">行きたい</option>
+                <option value="none">未設定</option>
+            </select>
+        </label>
     </div>
 
     @if (loadError is not null)
@@ -244,18 +265,28 @@
     }
     else
     {
-        <p class="panel-note">候補 @Filtered.Count() 件（初期リスト @candidates.Count 件）。タップで選択／解除できます。</p>
+        <p class="panel-note">候補 @Filtered.Count() 件（全 @candidates.Count 件）。名前をタップで選択／解除、「行った」「行きたい」は記録用タグです（行った @VisitedCount 件・行きたい @WantCount 件）。タグはこのブラウザにだけ保存され、共有URLには入りません。</p>
         <ul class="candidate-list">
             @foreach (var sauna in Filtered)
             {
                 var isSelected = selected.Any(s => s.Id == sauna.Id);
                 <li>
-                    <button type="button" class="candidate @(isSelected ? "candidate-selected" : "")"
-                            aria-pressed="@isSelected.ToString().ToLowerInvariant()" @onclick="async () => await Toggle(sauna)">
-                        <span class="candidate-name">@sauna.Name</span>
-                        <span class="candidate-place">@sauna.Prefecture@(string.IsNullOrWhiteSpace(sauna.City) ? "" : $"・{sauna.City}")</span>
-                        <span class="candidate-state">@(isSelected ? "選択中" : "選ぶ")</span>
-                    </button>
+                    <div class="candidate @(isSelected ? "candidate-selected" : "")">
+                        <button type="button" class="candidate-main"
+                                aria-pressed="@isSelected.ToString().ToLowerInvariant()" @onclick="async () => await Toggle(sauna)">
+                            <span class="candidate-name">@sauna.Name</span>
+                            <span class="candidate-place">@sauna.Prefecture@(string.IsNullOrWhiteSpace(sauna.City) ? "" : $"・{sauna.City}")</span>
+                            <span class="candidate-state">@(isSelected ? "選択中" : "選ぶ")</span>
+                        </button>
+                        <span class="mark-actions">
+                            <button type="button" class="mark-button @(MarkOf(sauna) == "visited" ? "mark-visited" : "")"
+                                    aria-pressed="@(MarkOf(sauna) == "visited").ToString().ToLowerInvariant()"
+                                    @onclick='async () => await ToggleMark(sauna, "visited")'>行った</button>
+                            <button type="button" class="mark-button @(MarkOf(sauna) == "want" ? "mark-want" : "")"
+                                    aria-pressed="@(MarkOf(sauna) == "want").ToString().ToLowerInvariant()"
+                                    @onclick='async () => await ToggleMark(sauna, "want")'>行きたい</button>
+                        </span>
+                    </div>
                 </li>
             }
         </ul>
@@ -343,6 +374,11 @@
     private string keyword = string.Empty;
     private string regionFilter = string.Empty;
     private string prefectureFilter = string.Empty;
+    private string markFilter = string.Empty;
+
+    // 「行った」「行きたい」の記録用タグ（値は "visited" / "want"）。
+    // このブラウザのlocalStorageにだけ保存し、共有URLには含めない。
+    private readonly Dictionary<string, string> marks = new();
 
     private string customName = string.Empty;
     private string customPrefecture = "滋賀県";
@@ -431,7 +467,13 @@
             loadError = ex.GetType().Name;
         }
         loaded = true;
-        if (!RestoreFromUrl())
+        if (RestoreFromUrl())
+        {
+            // 共有URLを開いた場合も自分のタグだけは読み込み、
+            // 編集時の自動保存で消えないようにする
+            await LoadMarksFromStorageAsync();
+        }
+        else
         {
             await RestoreFromStorageAsync();
         }
@@ -442,6 +484,8 @@
         AllPrefectures.Where(p => string.IsNullOrEmpty(regionFilter) || PrefectureRegion[p] == regionFilter);
 
     private IEnumerable<Sauna> Filtered => candidates.Where(s =>
+        (string.IsNullOrEmpty(markFilter) ||
+         (markFilter == "none" ? MarkOf(s) is null : MarkOf(s) == markFilter)) &&
         (string.IsNullOrEmpty(regionFilter) || s.Region == regionFilter) &&
         (string.IsNullOrEmpty(prefectureFilter) || s.Prefecture == prefectureFilter) &&
         (string.IsNullOrWhiteSpace(keyword) ||
@@ -458,6 +502,40 @@
         {
             prefectureFilter = string.Empty;
         }
+    }
+
+    // 初期リストはId、自由追加分は名前＋都道府県でタグを引く
+    // （自由追加分のIdは開くたびに変わるため）
+    private static string MarkKey(Sauna sauna) =>
+        sauna.IsCustom ? $"custom:{sauna.Name}|{sauna.Prefecture}" : sauna.Id;
+
+    private string? MarkOf(Sauna sauna) =>
+        marks.TryGetValue(MarkKey(sauna), out var mark) ? mark : null;
+
+    private string MarkLabel(Sauna sauna) => MarkOf(sauna) switch
+    {
+        "visited" => "行った",
+        "want" => "行きたい",
+        _ => string.Empty,
+    };
+
+    private int VisitedCount => candidates.Count(s => MarkOf(s) == "visited");
+    private int WantCount => candidates.Count(s => MarkOf(s) == "want");
+
+    private async Task ToggleMark(Sauna sauna, string value)
+    {
+        var key = MarkKey(sauna);
+        if (marks.TryGetValue(key, out var current) && current == value)
+        {
+            marks.Remove(key);
+        }
+        else
+        {
+            marks[key] = value;
+        }
+        // PNGのバッジ表示が変わるので作り直しを促す（共有URLはタグを含まないためそのまま）
+        pngDataUrl = null;
+        await SaveAsync();
     }
 
     private async Task Toggle(Sauna sauna)
@@ -567,6 +645,7 @@
     private sealed class SavedState : ShareState
     {
         [JsonPropertyName("c")] public List<ShareItem> Customs { get; set; } = new();
+        [JsonPropertyName("m")] public Dictionary<string, string> Marks { get; set; } = new();
     }
 
     private async Task SaveAsync()
@@ -583,6 +662,7 @@
                 Nickname = nickname.Trim(),
                 Items = selected.Select(ToShareItem).ToList(),
                 Customs = candidates.Where(s => s.IsCustom).Select(ToShareItem).ToList(),
+                Marks = new Dictionary<string, string>(marks),
             };
             var json = JsonSerializer.Serialize(state,
                 new JsonSerializerOptions { Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping });
@@ -627,6 +707,7 @@
                     AddCustomCandidate(custom.Name, custom.Prefecture, custom.City);
                 }
             }
+            ApplyMarks(state.Marks);
             var skipped = ApplyState(state);
             if (selected.Count > 0)
             {
@@ -638,6 +719,41 @@
         catch (Exception)
         {
             // 壊れた保存データは無視して最初から始める
+        }
+    }
+
+    private void ApplyMarks(Dictionary<string, string>? saved)
+    {
+        if (saved is null)
+        {
+            return;
+        }
+        foreach (var (key, value) in saved)
+        {
+            if (!string.IsNullOrEmpty(key) && (value == "visited" || value == "want"))
+            {
+                marks[key] = value;
+            }
+        }
+    }
+
+    private async Task LoadMarksFromStorageAsync()
+    {
+        try
+        {
+            var json = await JS.InvokeAsync<string?>("localStorage.getItem", StorageKey);
+            if (!string.IsNullOrEmpty(json))
+            {
+                var state = JsonSerializer.Deserialize<SavedState>(json);
+                if (state is not null && state.Version == 1)
+                {
+                    ApplyMarks(state.Marks);
+                }
+            }
+        }
+        catch (Exception)
+        {
+            storageUnavailable = true;
         }
     }
 
@@ -657,11 +773,13 @@
             storageUnavailable = true;
         }
         selected.Clear();
+        marks.Clear();
+        markFilter = string.Empty;
         candidates.RemoveAll(s => s.IsCustom);
         title = "私を構成する9つのサウナ";
         nickname = string.Empty;
         InvalidatePng();
-        message = "保存データを消しました。最初から選び直せます。";
+        message = "保存データを消しました（「行った」「行きたい」タグも含む）。最初から選び直せます。";
     }
 
     private Sauna AddCustomCandidate(string name, string prefecture, string? city)
@@ -883,6 +1001,7 @@
                     prefecture = s.Prefecture,
                     city = s.City,
                     region = s.Region,
+                    mark = MarkLabel(s),
                 }).ToArray(),
             };
             pngDataUrl = await JS.InvokeAsync<string>("sauna9Export.createPng", payload);

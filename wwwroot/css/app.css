@@ -245,3 +245,46 @@ label input, label select { margin-top: 4px; color: var(--ink); }
 .result-reasons-unknown { color: var(--muted); }
 .result-swap { margin: 4px 0 0; font-size: 0.85rem; }
 .result-swap:disabled { opacity: 0.45; cursor: default; text-decoration: none; }
+
+/* 行った／行きたいタグ */
+.tile-mark {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.92);
+    color: #1f2937;
+    font-size: 0.7rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+.candidate { flex-wrap: wrap; cursor: default; }
+.candidate-main {
+    flex: 1 1 100%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-align: left;
+    padding: 0;
+    border: none;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+}
+.mark-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; }
+.mark-button {
+    padding: 3px 10px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--muted);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+.mark-button:hover { border-color: var(--accent); }
+.mark-visited { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.mark-want { background: #d97706; border-color: #d97706; color: #fff; font-weight: 700; }
