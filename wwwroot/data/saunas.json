@@ -56,14 +56,6 @@
     "isCustom": false
   },
   {
-    "id": "s008",
-    "name": "郡山湯処 まねきの湯",
-    "prefecture": "福島県",
-    "city": "郡山市",
-    "region": "東北",
-    "isCustom": false
-  },
-  {
     "id": "s009",
     "name": "御老公の湯 境店",
     "prefecture": "茨城県",
@@ -630,7 +622,11 @@
     "prefecture": "山形県",
     "city": "山形市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s068",
@@ -638,7 +634,10 @@
     "prefecture": "山形県",
     "city": "山形市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s069",
@@ -3740,6 +3739,769 @@
     "tags": [
       "ロウリュ",
       "静か"
+    ]
+  },
+  {
+    "id": "s359",
+    "name": "モエレ天然温泉 たまゆらの杜",
+    "prefecture": "北海道",
+    "city": "札幌市",
+    "region": "北海道",
+    "isCustom": false
+  },
+  {
+    "id": "s360",
+    "name": "定山渓万世閣ホテルミリオーネ",
+    "prefecture": "北海道",
+    "city": "札幌市",
+    "region": "北海道",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s361",
+    "name": "北こぶし知床 ホテル＆リゾート",
+    "prefecture": "北海道",
+    "city": "斜里町",
+    "region": "北海道",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s362",
+    "name": "吹上温泉保養センター 白銀荘",
+    "prefecture": "北海道",
+    "city": "上富良野町",
+    "region": "北海道",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "自然系",
+      "自然"
+    ]
+  },
+  {
+    "id": "s363",
+    "name": "洞爺湖万世閣ホテルレイクサイドテラス",
+    "prefecture": "北海道",
+    "city": "洞爺湖町",
+    "region": "北海道",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s364",
+    "name": "第一滝本館",
+    "prefecture": "北海道",
+    "city": "登別市",
+    "region": "北海道",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s365",
+    "name": "十勝川温泉第一ホテル",
+    "prefecture": "北海道",
+    "city": "音更町",
+    "region": "北海道",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s366",
+    "name": "プレミアホテル-CABIN-旭川",
+    "prefecture": "北海道",
+    "city": "旭川市",
+    "region": "北海道",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s367",
+    "name": "層雲峡 朝陽亭",
+    "prefecture": "北海道",
+    "city": "上川町",
+    "region": "北海道",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s368",
+    "name": "しこつ湖 鶴雅リゾートスパ 水の謌",
+    "prefecture": "北海道",
+    "city": "千歳市",
+    "region": "北海道",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s369",
+    "name": "函館・湯の川温泉 ホテル万惣",
+    "prefecture": "北海道",
+    "city": "函館市",
+    "region": "北海道",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "レトロ",
+      "モダン"
+    ]
+  },
+  {
+    "id": "s370",
+    "name": "湯宿だいいち",
+    "prefecture": "北海道",
+    "city": "中標津町",
+    "region": "北海道",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s371",
+    "name": "あすなろ温泉",
+    "prefecture": "青森県",
+    "city": "青森市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s372",
+    "name": "極楽湯 青森店",
+    "prefecture": "青森県",
+    "city": "青森市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s373",
+    "name": "ホテルグランメール山海荘",
+    "prefecture": "青森県",
+    "city": "鰺ヶ沢町",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s374",
+    "name": "きずなの湯 境関温泉",
+    "prefecture": "青森県",
+    "city": "弘前市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "自然"
+    ]
+  },
+  {
+    "id": "s375",
+    "name": "十和田サウナ",
+    "prefecture": "青森県",
+    "city": "十和田市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "自然系",
+      "自然"
+    ]
+  },
+  {
+    "id": "s376",
+    "name": "三沢空港温泉",
+    "prefecture": "青森県",
+    "city": "三沢市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s377",
+    "name": "むつグランドホテル（斗南温泉 美人の湯）",
+    "prefecture": "青森県",
+    "city": "むつ市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "外気浴",
+      "自然"
+    ]
+  },
+  {
+    "id": "s378",
+    "name": "極楽湯 八戸店",
+    "prefecture": "青森県",
+    "city": "八戸市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s379",
+    "name": "大鰐町地域交流センター 鰐come（鰐の湯）",
+    "prefecture": "青森県",
+    "city": "大鰐町",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s380",
+    "name": "古戦場",
+    "prefecture": "岩手県",
+    "city": "一関市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s381",
+    "name": "ラ・フランス温泉館",
+    "prefecture": "岩手県",
+    "city": "紫波町",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s382",
+    "name": "焼石クアパーク ひめかゆ",
+    "prefecture": "岩手県",
+    "city": "奥州市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然"
+    ]
+  },
+  {
+    "id": "s383",
+    "name": "カダルテラス金田一",
+    "prefecture": "岩手県",
+    "city": "二戸市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s384",
+    "name": "湯の杜 ホテル志戸平",
+    "prefecture": "岩手県",
+    "city": "花巻市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "静か",
+      "自然"
+    ]
+  },
+  {
+    "id": "s385",
+    "name": "鉛温泉 藤三旅館",
+    "prefecture": "岩手県",
+    "city": "花巻市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ",
+      "外気浴",
+      "静か",
+      "レトロ",
+      "自然"
+    ]
+  },
+  {
+    "id": "s386",
+    "name": "ひづめゆ",
+    "prefecture": "岩手県",
+    "city": "紫波町",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s387",
+    "name": "花巻温泉 ホテル花巻",
+    "prefecture": "岩手県",
+    "city": "花巻市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s388",
+    "name": "安比温泉 白樺の湯",
+    "prefecture": "岩手県",
+    "city": "八幡平市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "自然"
+    ]
+  },
+  {
+    "id": "s389",
+    "name": "スーパー銭湯 極楽湯 多賀城店",
+    "prefecture": "宮城県",
+    "city": "多賀城市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s390",
+    "name": "スーパー銭湯 極楽湯 名取店",
+    "prefecture": "宮城県",
+    "city": "名取市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s391",
+    "name": "極楽湯 富谷店",
+    "prefecture": "宮城県",
+    "city": "富谷市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s392",
+    "name": "石巻天然温泉 元気の湯",
+    "prefecture": "宮城県",
+    "city": "石巻市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s393",
+    "name": "加護坊温泉 さくらの湯",
+    "prefecture": "宮城県",
+    "city": "大崎市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "自然"
+    ]
+  },
+  {
+    "id": "s394",
+    "name": "天然温泉もみの木",
+    "prefecture": "宮城県",
+    "city": "角田市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "静か"
+    ]
+  },
+  {
+    "id": "s395",
+    "name": "サウナ＆カプセル キュア国分町",
+    "prefecture": "宮城県",
+    "city": "仙台市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s396",
+    "name": "アクアイグニス仙台 藤塚の湯",
+    "prefecture": "宮城県",
+    "city": "仙台市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s397",
+    "name": "仙台湯処 サンピアの湯",
+    "prefecture": "宮城県",
+    "city": "仙台市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s398",
+    "name": "ときめき交流センター ゆっぷる",
+    "prefecture": "秋田県",
+    "city": "横手市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "静か",
+      "自然"
+    ]
+  },
+  {
+    "id": "s399",
+    "name": "天王温泉 くららの湯",
+    "prefecture": "秋田県",
+    "city": "潟上市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "マイルド"
+    ]
+  },
+  {
+    "id": "s400",
+    "name": "協和温泉 四季の湯",
+    "prefecture": "秋田県",
+    "city": "大仙市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s401",
+    "name": "中里温泉",
+    "prefecture": "秋田県",
+    "city": "大仙市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "モダン"
+    ]
+  },
+  {
+    "id": "s402",
+    "name": "鶴舞温泉",
+    "prefecture": "秋田県",
+    "city": "由利本荘市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "自然"
+    ]
+  },
+  {
+    "id": "s403",
+    "name": "黄桜温泉 湯楽里",
+    "prefecture": "秋田県",
+    "city": "由利本荘市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "レトロ"
+    ]
+  },
+  {
+    "id": "s404",
+    "name": "能代山本スポーツリゾートセンター アリナス",
+    "prefecture": "秋田県",
+    "city": "能代市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s405",
+    "name": "クアドーム ザ・ブーン",
+    "prefecture": "秋田県",
+    "city": "秋田市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "にぎやか"
+    ]
+  },
+  {
+    "id": "s406",
+    "name": "蔵サウナと文化財の宿 森長",
+    "prefecture": "秋田県",
+    "city": "男鹿市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "ホテル・旅館",
+      "レトロ"
+    ]
+  },
+  {
+    "id": "s407",
+    "name": "極楽湯グループ 鷹山の湯",
+    "prefecture": "山形県",
+    "city": "米沢市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s408",
+    "name": "天童最上川温泉 ゆぴあ",
+    "prefecture": "山形県",
+    "city": "天童市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s409",
+    "name": "庄内町ギャラリー温泉 町湯",
+    "prefecture": "山形県",
+    "city": "庄内町",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s410",
+    "name": "坊平リカバリー温泉 高源ゆ",
+    "prefecture": "山形県",
+    "city": "上山市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s411",
+    "name": "プライベートサウナ 月灯り -TSUKIAKARI-",
+    "prefecture": "山形県",
+    "city": "天童市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "水風呂キンキン",
+      "ロウリュ",
+      "外気浴",
+      "静か",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s412",
+    "name": "水曜日の小野川温泉",
+    "prefecture": "山形県",
+    "city": "米沢市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s413",
+    "name": "鳥海温泉保養センター あぽん西浜",
+    "prefecture": "山形県",
+    "city": "遊佐町",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s414",
+    "name": "水沢温泉館",
+    "prefecture": "山形県",
+    "city": "西川町",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s415",
+    "name": "ひまわり温泉 ゆ・ら・ら",
+    "prefecture": "山形県",
+    "city": "中山町",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s416",
+    "name": "あったまりランド深堀",
+    "prefecture": "山形県",
+    "city": "大石田町",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s417",
+    "name": "御とめ湯り",
+    "prefecture": "福島県",
+    "city": "福島市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "水風呂キンキン",
+      "外気浴",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s418",
+    "name": "いつでもサウナ",
+    "prefecture": "福島県",
+    "city": "福島市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s419",
+    "name": "エンゼルフォレスト白河高原 森のサウナ kaveri",
+    "prefecture": "福島県",
+    "city": "天栄村",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "自然系",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s420",
+    "name": "ひばり温泉",
+    "prefecture": "福島県",
+    "city": "須賀川市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s421",
+    "name": "陽日の郷 あづま館 岳のサウナ",
+    "prefecture": "福島県",
+    "city": "二本松市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "ホテル・旅館",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s422",
+    "name": "きつねうち温泉",
+    "prefecture": "福島県",
+    "city": "白河市",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s423",
+    "name": "ルネサンス棚倉",
+    "prefecture": "福島県",
+    "city": "棚倉町",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s424",
+    "name": "はなわ湯岐温泉 湯遊ランドはなわ",
+    "prefecture": "福島県",
+    "city": "塙町",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "自然系",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s425",
+    "name": "新田川温泉 はらまちユッサ",
+    "prefecture": "福島県",
+    "city": "南相馬市",
+    "region": "東北",
+    "isCustom": false
+  },
+  {
+    "id": "s426",
+    "name": "ホテルリステル猪苗代",
+    "prefecture": "福島県",
+    "city": "猪苗代町",
+    "region": "東北",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
     ]
   }
 ]
