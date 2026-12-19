@@ -77,7 +77,11 @@
     "prefecture": "栃木県",
     "city": "宇都宮市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s011",
@@ -85,7 +89,10 @@
     "prefecture": "群馬県",
     "city": "前橋市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース"
+    ]
   },
   {
     "id": "s012",
@@ -93,7 +100,10 @@
     "prefecture": "埼玉県",
     "city": "草加市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
   },
   {
     "id": "s013",
@@ -101,7 +111,10 @@
     "prefecture": "埼玉県",
     "city": "さいたま市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース"
+    ]
   },
   {
     "id": "s014",
@@ -109,7 +122,11 @@
     "prefecture": "千葉県",
     "city": "流山市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "水風呂キンキン"
+    ]
   },
   {
     "id": "s015",
@@ -117,7 +134,11 @@
     "prefecture": "東京都",
     "city": "台東区",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "アウフグース"
+    ]
   },
   {
     "id": "s016",
@@ -125,7 +146,14 @@
     "prefecture": "東京都",
     "city": "豊島区",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "ロウリュ",
+      "水風呂キンキン",
+      "水風呂やさしめ",
+      "モダン"
+    ]
   },
   {
     "id": "s017",
@@ -133,7 +161,11 @@
     "prefecture": "東京都",
     "city": "墨田区",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "銭湯",
+      "外気浴"
+    ]
   },
   {
     "id": "s018",
@@ -141,7 +173,12 @@
     "prefecture": "神奈川県",
     "city": "横浜市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s019",
@@ -625,7 +662,11 @@
     "prefecture": "茨城県",
     "city": "水戸市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s072",
@@ -633,7 +674,10 @@
     "prefecture": "茨城県",
     "city": "つくば市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s073",
@@ -649,7 +693,11 @@
     "prefecture": "栃木県",
     "city": "小山市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s075",
@@ -657,7 +705,10 @@
     "prefecture": "群馬県",
     "city": "高崎市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s076",
@@ -665,7 +716,11 @@
     "prefecture": "群馬県",
     "city": "前橋市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s077",
@@ -673,7 +728,10 @@
     "prefecture": "埼玉県",
     "city": "さいたま市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
   },
   {
     "id": "s078",
@@ -689,7 +747,10 @@
     "prefecture": "千葉県",
     "city": "千葉市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
   },
   {
     "id": "s080",
@@ -697,7 +758,10 @@
     "prefecture": "東京都",
     "city": "渋谷区",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース"
+    ]
   },
   {
     "id": "s081",
@@ -713,7 +777,11 @@
     "prefecture": "神奈川県",
     "city": "横浜市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "静か"
+    ]
   },
   {
     "id": "s083",
@@ -729,7 +797,11 @@
     "prefecture": "神奈川県",
     "city": "横浜市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "アウフグース"
+    ]
   },
   {
     "id": "s085",
@@ -737,7 +809,10 @@
     "prefecture": "神奈川県",
     "city": "茅ヶ崎市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース"
+    ]
   },
   {
     "id": "s086",
@@ -2915,6 +2990,756 @@
       "静か",
       "ホテル・旅館",
       "自然系"
+    ]
+  },
+  {
+    "id": "s293",
+    "name": "SPA&ごはん ゆるうむ",
+    "prefecture": "茨城県",
+    "city": "水戸市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s294",
+    "name": "ひたちなか温泉 喜楽里別邸",
+    "prefecture": "茨城県",
+    "city": "ひたちなか市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "静か",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s295",
+    "name": "天然温泉 きぬの湯",
+    "prefecture": "茨城県",
+    "city": "常総市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "マイルド",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s296",
+    "name": "湯楽の里 日立店",
+    "prefecture": "茨城県",
+    "city": "日立市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s297",
+    "name": "湯楽の里 土浦店",
+    "prefecture": "茨城県",
+    "city": "土浦市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s298",
+    "name": "あそう温泉 白帆の湯",
+    "prefecture": "茨城県",
+    "city": "行方市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s299",
+    "name": "常総ONSEN＆SAUNA お湯むすび",
+    "prefecture": "茨城県",
+    "city": "常総市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s300",
+    "name": "天然温泉 湯舞音 龍ケ崎店",
+    "prefecture": "茨城県",
+    "city": "龍ケ崎市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s301",
+    "name": "ビアスパークしもつま",
+    "prefecture": "茨城県",
+    "city": "下妻市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s302",
+    "name": "宇都宮天然温泉 ベルさくらの湯",
+    "prefecture": "栃木県",
+    "city": "宇都宮市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s303",
+    "name": "宮の街道温泉 江戸遊",
+    "prefecture": "栃木県",
+    "city": "宇都宮市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s304",
+    "name": "佐野やすらぎの湯",
+    "prefecture": "栃木県",
+    "city": "佐野市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s305",
+    "name": "極楽湯 宇都宮店",
+    "prefecture": "栃木県",
+    "city": "宇都宮市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s306",
+    "name": "栃木温泉 湯楽の里",
+    "prefecture": "栃木県",
+    "city": "栃木市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s307",
+    "name": "真岡いがしら温泉 おふろcafé いちごの湯",
+    "prefecture": "栃木県",
+    "city": "真岡市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s308",
+    "name": "塩原あかつきの湯",
+    "prefecture": "栃木県",
+    "city": "那須塩原市",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s309",
+    "name": "益子舘 里山リゾートホテル",
+    "prefecture": "栃木県",
+    "city": "芳賀郡益子町",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "ホテル・旅館",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s310",
+    "name": "Snow Peak KANUMA Campfield & Spa",
+    "prefecture": "栃木県",
+    "city": "鹿沼市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s311",
+    "name": "湯楽の里 伊勢崎店",
+    "prefecture": "群馬県",
+    "city": "伊勢崎市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s312",
+    "name": "あいのやまの湯",
+    "prefecture": "群馬県",
+    "city": "前橋市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "自然系",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s313",
+    "name": "前橋やすらぎの湯",
+    "prefecture": "群馬県",
+    "city": "伊勢崎市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "静か",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s314",
+    "name": "天然温泉 伊勢崎ゆまーる",
+    "prefecture": "群馬県",
+    "city": "伊勢崎市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s315",
+    "name": "群馬温泉やすらぎの湯",
+    "prefecture": "群馬県",
+    "city": "高崎市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s316",
+    "name": "天然温泉ゆらぶ桐生店",
+    "prefecture": "群馬県",
+    "city": "桐生市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s317",
+    "name": "草津温泉 大滝乃湯",
+    "prefecture": "群馬県",
+    "city": "吾妻郡草津町",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s318",
+    "name": "まえばし赤城の湯",
+    "prefecture": "群馬県",
+    "city": "前橋市",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s319",
+    "name": "湯の道利久 前橋南インター店",
+    "prefecture": "群馬県",
+    "city": "前橋市",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s320",
+    "name": "竜泉寺の湯 草加谷塚店",
+    "prefecture": "埼玉県",
+    "city": "草加市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "水風呂キンキン"
+    ]
+  },
+  {
+    "id": "s321",
+    "name": "美楽温泉 SPA-HERBS",
+    "prefecture": "埼玉県",
+    "city": "さいたま市北区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s322",
+    "name": "湯屋敷孝楽",
+    "prefecture": "埼玉県",
+    "city": "さいたま市浦和区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s323",
+    "name": "小江戸温泉 KASHIBA",
+    "prefecture": "埼玉県",
+    "city": "川越市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s324",
+    "name": "所沢温泉 湯楽の里",
+    "prefecture": "埼玉県",
+    "city": "所沢市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s325",
+    "name": "宮沢湖温泉 喜楽里別邸",
+    "prefecture": "埼玉県",
+    "city": "飯能市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s326",
+    "name": "おふろcafé ハレニワの湯",
+    "prefecture": "埼玉県",
+    "city": "熊谷市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s327",
+    "name": "天然温泉 花咲の湯",
+    "prefecture": "埼玉県",
+    "city": "上尾市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s328",
+    "name": "極楽湯 ロイヤル川口",
+    "prefecture": "埼玉県",
+    "city": "川口市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s329",
+    "name": "笑がおの湯 松戸矢切店",
+    "prefecture": "千葉県",
+    "city": "松戸市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s330",
+    "name": "野天風呂 湯の郷",
+    "prefecture": "千葉県",
+    "city": "野田市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s331",
+    "name": "酒々井温泉 湯楽の里",
+    "prefecture": "千葉県",
+    "city": "印旛郡酒々井町",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s332",
+    "name": "佐倉天然温泉 澄流",
+    "prefecture": "千葉県",
+    "city": "佐倉市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s333",
+    "name": "成田空港温泉 空の湯",
+    "prefecture": "千葉県",
+    "city": "山武郡芝山町",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s334",
+    "name": "天然温泉 湯舞音 袖ケ浦店",
+    "prefecture": "千葉県",
+    "city": "袖ケ浦市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s335",
+    "name": "楽天地天然温泉 法典の湯",
+    "prefecture": "千葉県",
+    "city": "市川市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s336",
+    "name": "スパ＆ホテル 舞浜ユーラシア",
+    "prefecture": "千葉県",
+    "city": "浦安市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s337",
+    "name": "市原温泉 湯楽の里",
+    "prefecture": "千葉県",
+    "city": "市原市",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s338",
+    "name": "改良湯",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s339",
+    "name": "サウナ東京",
+    "prefecture": "東京都",
+    "city": "港区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "水風呂キンキン",
+      "水風呂やさしめ",
+      "静か"
+    ]
+  },
+  {
+    "id": "s340",
+    "name": "松本湯",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "銭湯",
+      "ロウリュ",
+      "静か"
+    ]
+  },
+  {
+    "id": "s341",
+    "name": "寿湯",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s342",
+    "name": "ひだまりの泉 萩の湯",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
+  },
+  {
+    "id": "s343",
+    "name": "スパ＆カプセル ニューウイング",
+    "prefecture": "東京都",
+    "city": "墨田区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s344",
+    "name": "両国湯屋江戸遊",
+    "prefecture": "東京都",
+    "city": "墨田区",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s345",
+    "name": "豊島園 庭の湯",
+    "prefecture": "東京都",
+    "city": "練馬区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "静か",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s346",
+    "name": "荻窪なごみの湯",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s347",
+    "name": "稲城天然温泉 季乃彩",
+    "prefecture": "東京都",
+    "city": "稲城市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s348",
+    "name": "横浜みなとみらい万葉倶楽部",
+    "prefecture": "神奈川県",
+    "city": "横浜市中区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s349",
+    "name": "港北天然温泉 ゆったりCOco",
+    "prefecture": "神奈川県",
+    "city": "横浜市都筑区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "マイルド",
+      "ロウリュ",
+      "水風呂キンキン",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s350",
+    "name": "朝日湯源泉ゆいる",
+    "prefecture": "神奈川県",
+    "city": "川崎市川崎区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s351",
+    "name": "天然温泉 満天の湯",
+    "prefecture": "神奈川県",
+    "city": "横浜市保土ケ谷区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s352",
+    "name": "溝口温泉 喜楽里",
+    "prefecture": "神奈川県",
+    "city": "川崎市高津区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "静か"
+    ]
+  },
+  {
+    "id": "s353",
+    "name": "ヨコヤマ・ユーランド鶴見",
+    "prefecture": "神奈川県",
+    "city": "横浜市鶴見区",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s354",
+    "name": "天然温泉 湯花楽 厚木店",
+    "prefecture": "神奈川県",
+    "city": "厚木市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "静か"
+    ]
+  },
+  {
+    "id": "s355",
+    "name": "小田原お堀端 万葉の湯",
+    "prefecture": "神奈川県",
+    "city": "小田原市",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s356",
+    "name": "横須賀温泉 湯楽の里",
+    "prefecture": "神奈川県",
+    "city": "横須賀市",
+    "region": "関東",
+    "isCustom": false
+  },
+  {
+    "id": "s357",
+    "name": "天然温泉 すすき野湯けむりの里",
+    "prefecture": "神奈川県",
+    "city": "横浜市青葉区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s358",
+    "name": "喜楽里別邸 横浜青葉店",
+    "prefecture": "神奈川県",
+    "city": "横浜市青葉区",
+    "region": "関東",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "静か"
     ]
   }
 ]
