@@ -181,7 +181,14 @@
     "prefecture": "山梨県",
     "city": "南都留郡山中湖村",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ロウリュ",
+      "外気浴",
+      "ホテル・旅館",
+      "自然系"
+    ]
   },
   {
     "id": "s024",
@@ -189,7 +196,12 @@
     "prefecture": "長野県",
     "city": "上水内郡信濃町",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "自然系"
+    ]
   },
   {
     "id": "s025",
@@ -197,7 +209,11 @@
     "prefecture": "岐阜県",
     "city": "大垣市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "水風呂キンキン"
+    ]
   },
   {
     "id": "s026",
@@ -205,7 +221,10 @@
     "prefecture": "静岡県",
     "city": "静岡市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め"
+    ]
   },
   {
     "id": "s027",
@@ -213,7 +232,11 @@
     "prefecture": "愛知県",
     "city": "名古屋市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s028",
@@ -229,7 +252,12 @@
     "prefecture": "三重県",
     "city": "桑名市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "水風呂キンキン",
+      "ロウリュ"
+    ]
   },
   {
     "id": "s030",
@@ -781,7 +809,10 @@
     "prefecture": "山梨県",
     "city": "甲府市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s095",
@@ -789,7 +820,13 @@
     "prefecture": "山梨県",
     "city": "富士吉田市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "水風呂キンキン",
+      "ロウリュ",
+      "スーパー銭湯",
+      "レトロ"
+    ]
   },
   {
     "id": "s096",
@@ -797,7 +834,11 @@
     "prefecture": "長野県",
     "city": "松本市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "静か"
+    ]
   },
   {
     "id": "s097",
@@ -805,7 +846,11 @@
     "prefecture": "長野県",
     "city": "長野市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "マイルド",
+      "ロウリュ"
+    ]
   },
   {
     "id": "s098",
@@ -813,7 +858,12 @@
     "prefecture": "岐阜県",
     "city": "岐阜市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s099",
@@ -821,7 +871,10 @@
     "prefecture": "岐阜県",
     "city": "各務原市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
   },
   {
     "id": "s100",
@@ -837,7 +890,11 @@
     "prefecture": "静岡県",
     "city": "浜松市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s102",
@@ -861,7 +918,11 @@
     "prefecture": "愛知県",
     "city": "名古屋市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "静か"
+    ]
   },
   {
     "id": "s105",
@@ -869,7 +930,12 @@
     "prefecture": "三重県",
     "city": "四日市市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "外気浴"
+    ]
   },
   {
     "id": "s106",
@@ -2173,6 +2239,681 @@
     "region": "近畿",
     "isCustom": false,
     "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s234",
+    "name": "いなべ阿下喜ベース",
+    "prefecture": "三重県",
+    "city": "いなべ市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "外気浴",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s235",
+    "name": "鈴鹿天然温泉 花しょうぶ",
+    "prefecture": "三重県",
+    "city": "鈴鹿市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s236",
+    "name": "松阪温泉GURUSPA",
+    "prefecture": "三重県",
+    "city": "松阪市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "水風呂キンキン",
+      "ロウリュ",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s237",
+    "name": "極楽湯 津店",
+    "prefecture": "三重県",
+    "city": "津市",
+    "region": "近畿",
+    "isCustom": false
+  },
+  {
+    "id": "s238",
+    "name": "癒しの里 名張の湯",
+    "prefecture": "三重県",
+    "city": "名張市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s239",
+    "name": "本草湯（VISON内）",
+    "prefecture": "三重県",
+    "city": "多気郡多気町",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s240",
+    "name": "天然温泉かけ流し ゆうゆう会館",
+    "prefecture": "三重県",
+    "city": "四日市市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s241",
+    "name": "島ヶ原温泉 やぶっちゃの湯",
+    "prefecture": "三重県",
+    "city": "伊賀市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s242",
+    "name": "スーパー銭湯 鈴の湯",
+    "prefecture": "三重県",
+    "city": "松阪市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s243",
+    "name": "松阪温泉 熊野の郷",
+    "prefecture": "三重県",
+    "city": "松阪市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s244",
+    "name": "伊賀の国大山田温泉 さるびの",
+    "prefecture": "三重県",
+    "city": "伊賀市",
+    "region": "近畿",
+    "isCustom": false,
+    "tags": [
+      "静か",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s245",
+    "name": "大曽根温泉 湯の城",
+    "prefecture": "愛知県",
+    "city": "名古屋市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s246",
+    "name": "天然温泉 かきつばた",
+    "prefecture": "愛知県",
+    "city": "刈谷市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "水風呂キンキン"
+    ]
+  },
+  {
+    "id": "s247",
+    "name": "おかざき楽の湯",
+    "prefecture": "愛知県",
+    "city": "岡崎市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s248",
+    "name": "RAKU SPA GARDEN 名古屋",
+    "prefecture": "愛知県",
+    "city": "名古屋市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s249",
+    "name": "スーパーサウナ一宮",
+    "prefecture": "愛知県",
+    "city": "一宮市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "外気浴",
+      "静か"
+    ]
+  },
+  {
+    "id": "s250",
+    "name": "天然温泉 こまき楽の湯",
+    "prefecture": "愛知県",
+    "city": "小牧市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s251",
+    "name": "湯のや 天然温泉 湯吉郎",
+    "prefecture": "愛知県",
+    "city": "清須市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s252",
+    "name": "アクアリゾート岐阜ふじの湯",
+    "prefecture": "岐阜県",
+    "city": "岐阜市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s253",
+    "name": "六条温泉 喜多の湯",
+    "prefecture": "岐阜県",
+    "city": "岐阜市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s254",
+    "name": "湯どころ みのり",
+    "prefecture": "岐阜県",
+    "city": "羽島郡岐南町",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "水風呂キンキン",
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s255",
+    "name": "大垣天然温泉 湯の城",
+    "prefecture": "岐阜県",
+    "city": "大垣市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ロウリュ",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s256",
+    "name": "天光の湯",
+    "prefecture": "岐阜県",
+    "city": "多治見市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "水風呂キンキン",
+      "ロウリュ",
+      "外気浴",
+      "静か"
+    ]
+  },
+  {
+    "id": "s257",
+    "name": "天然温泉 三峰",
+    "prefecture": "岐阜県",
+    "city": "可児市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "自然"
+    ]
+  },
+  {
+    "id": "s258",
+    "name": "ぎなん温泉",
+    "prefecture": "岐阜県",
+    "city": "羽島郡岐南町",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s259",
+    "name": "倉知温泉 マーゴの湯",
+    "prefecture": "岐阜県",
+    "city": "関市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s260",
+    "name": "リブマックスリゾート飛騨高山～臥龍の郷～",
+    "prefecture": "岐阜県",
+    "city": "高山市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然"
+    ]
+  },
+  {
+    "id": "s261",
+    "name": "とき温泉 KAMABA",
+    "prefecture": "岐阜県",
+    "city": "土岐市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s262",
+    "name": "サウナ鷹の湯",
+    "prefecture": "静岡県",
+    "city": "富士市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ロウリュ",
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s263",
+    "name": "SOLA SPA 浜北温泉",
+    "prefecture": "静岡県",
+    "city": "浜松市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s264",
+    "name": "駿河健康ランド",
+    "prefecture": "静岡県",
+    "city": "静岡市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s265",
+    "name": "RAKU SPA Cafe 浜松",
+    "prefecture": "静岡県",
+    "city": "浜松市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s266",
+    "name": "OYUGIWA浜松市野",
+    "prefecture": "静岡県",
+    "city": "浜松市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース"
+    ]
+  },
+  {
+    "id": "s267",
+    "name": "エキチカ温泉・くろしお",
+    "prefecture": "静岡県",
+    "city": "焼津市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s268",
+    "name": "ゆうだい温泉",
+    "prefecture": "静岡県",
+    "city": "三島市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s269",
+    "name": "島田蓬莱の湯",
+    "prefecture": "静岡県",
+    "city": "島田市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "静か"
+    ]
+  },
+  {
+    "id": "s270",
+    "name": "浜名湖かんざんじ温泉 華咲の湯",
+    "prefecture": "静岡県",
+    "city": "浜松市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s271",
+    "name": "袋井温泉 和の湯",
+    "prefecture": "静岡県",
+    "city": "袋井市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "マイルド"
+    ]
+  },
+  {
+    "id": "s272",
+    "name": "信州健康ランド",
+    "prefecture": "長野県",
+    "city": "塩尻市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ロウリュ",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s273",
+    "name": "星野温泉 トンボの湯",
+    "prefecture": "長野県",
+    "city": "北佐久郡軽井沢町",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s274",
+    "name": "関谷温泉 湯っ蔵んど",
+    "prefecture": "長野県",
+    "city": "須坂市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s275",
+    "name": "権堂温泉テルメDOME",
+    "prefecture": "長野県",
+    "city": "長野市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s276",
+    "name": "UUueda（ユーユーウエダ）",
+    "prefecture": "長野県",
+    "city": "上田市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "水風呂キンキン",
+      "ロウリュ",
+      "静か"
+    ]
+  },
+  {
+    "id": "s277",
+    "name": "湯田中温泉 よろづや プライベートSPA「梵」",
+    "prefecture": "長野県",
+    "city": "下高井郡山ノ内町",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "マイルド",
+      "ロウリュ",
+      "外気浴",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s278",
+    "name": "白樺リゾート池の平ホテル 湖天の湯",
+    "prefecture": "長野県",
+    "city": "北佐久郡立科町",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "ホテル・旅館",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s279",
+    "name": "おかや温泉 美肌の湯 ロマネット",
+    "prefecture": "長野県",
+    "city": "岡谷市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
+  },
+  {
+    "id": "s280",
+    "name": "湯ったり～な昼神",
+    "prefecture": "長野県",
+    "city": "下伊那郡阿智村",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s281",
+    "name": "天龍峡温泉交流館 ご湯っくり",
+    "prefecture": "長野県",
+    "city": "飯田市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "自然系"
+    ]
+  },
+  {
+    "id": "s282",
+    "name": "平尾温泉 みはらしの湯",
+    "prefecture": "長野県",
+    "city": "佐久市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "外気浴"
+    ]
+  },
+  {
+    "id": "s283",
+    "name": "石和健康ランド",
+    "prefecture": "山梨県",
+    "city": "笛吹市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s284",
+    "name": "山梨泊まれる温泉 より道の湯",
+    "prefecture": "山梨県",
+    "city": "都留市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "ホテル・旅館"
+    ]
+  },
+  {
+    "id": "s285",
+    "name": "天然温泉 ヘルシースパサンロード",
+    "prefecture": "山梨県",
+    "city": "甲府市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s286",
+    "name": "新湯治場 秋山温泉",
+    "prefecture": "山梨県",
+    "city": "上野原市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s287",
+    "name": "らくだとぺんぎん",
+    "prefecture": "山梨県",
+    "city": "甲府市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "静か"
+    ]
+  },
+  {
+    "id": "s288",
+    "name": "多摩源流 小菅の湯",
+    "prefecture": "山梨県",
+    "city": "北都留郡小菅村",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "外気浴",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s289",
+    "name": "富士眺望の湯 ゆらり",
+    "prefecture": "山梨県",
+    "city": "南都留郡鳴沢村",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "自然系"
+    ]
+  },
+  {
+    "id": "s290",
+    "name": "源泉掛け流しの湯 湯殿館",
+    "prefecture": "山梨県",
+    "city": "中央市",
+    "region": "中部",
+    "isCustom": false
+  },
+  {
+    "id": "s291",
+    "name": "やまなみの湯",
+    "prefecture": "山梨県",
+    "city": "南アルプス市",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
+  },
+  {
+    "id": "s292",
+    "name": "たかの友梨 スパ＆ホテル 桜庵",
+    "prefecture": "山梨県",
+    "city": "南都留郡富士河口湖町",
+    "region": "中部",
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "静か",
+      "ホテル・旅館",
       "自然系"
     ]
   }
