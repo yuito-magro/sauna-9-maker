@@ -143,6 +143,42 @@
         <input class="share-url" readonly value="@shareUrl" aria-label="共有URL" />
         <p class="panel-note">このURLを開くと、タイトル・名前・選んだサウナ（並び順と自由追加分も含む）とテーマ・フォントが復元されます。選択やタイトル、テーマを変えたら、もう一度「共有URLを作る」を押してください。</p>
     }
+
+    <div class="post-template">
+        <h3 class="diag-heading">Xへの投稿文</h3>
+        <p class="panel-note">PNG画像を添付して投稿するときの文章を、タイトル・選んだ施設・ハッシュタグ・共有URLから作ります。先に「共有URLを作る」を押しておくと、そのURLが文末に入ります（作っていない場合はこのページのURLが入ります）。「行った」「行きたい」タグは投稿文に入りません。</p>
+        <div class="chip-row" role="group" aria-label="投稿文の形式">
+            @foreach (var option in PostStyleOptions)
+            {
+                var opt = option;
+                <button type="button" class="chip @(postStyle == opt.Value ? "chip-selected" : "")"
+                        aria-pressed="@((postStyle == opt.Value).ToString().ToLowerInvariant())"
+                        @onclick="() => SetPostStyle(opt.Value)">@opt.Label</button>
+            }
+        </div>
+        <div class="share-actions">
+            <button type="button" class="primary-button" disabled="@(selected.Count == 0)" @onclick="CreatePostText">
+                投稿文を作る
+            </button>
+            @if (!string.IsNullOrEmpty(postText))
+            {
+                <button type="button" class="primary-button secondary-button" @onclick="CopyPostText">投稿文をコピー</button>
+                <a class="primary-button secondary-button download-button" href="@XPostUrl" target="_blank" rel="noopener noreferrer">Xで投稿する</a>
+            }
+        </div>
+        @if (!string.IsNullOrEmpty(postText))
+        {
+            <textarea class="post-text" rows="8" @bind="postText" @bind:event="oninput" aria-label="Xへの投稿文（編集できます）"></textarea>
+            <p class="panel-note">
+                目安 @PostWeightedLength / 280（日本語は1文字で2、URLは長さによらず23として数えた概算です。実際の判定はXの画面で確認してください）。
+                @if (PostWeightedLength > 280)
+                {
+                    <span class="post-over">280を超えているので、「短め」にするか施設名を削ってください。</span>
+                }
+                文章はこの欄で直接編集できます。選択やタイトルを変えたら、もう一度「投稿文を作る」を押してください（編集した文章は上書きされます）。PNG画像は自動では添付されないので、投稿画面で保存した画像を選んでください。
+            </p>
+        }
+    </div>
 </section>
 
 <section class="panel">
@@ -397,6 +433,8 @@
     private string? pngDataUrl;
     private bool exporting;
     private string? shareUrl;
+    private string postStyle = "standard";
+    private string postText = string.Empty;
 
     private string title = "私を構成する9つのサウナ";
     private string nickname = string.Empty;
@@ -710,6 +748,8 @@
     {
         pngDataUrl = null;
         shareUrl = null;
+        // 投稿文は共有URLと選択内容を含むため、変わったら作り直しを促す
+        postText = string.Empty;
     }
 
     private async Task OnBoardEdited()
@@ -964,6 +1004,113 @@
             "cancelled" => "共有をやめました。URLはそのまま使えます。",
             _ => "共有できませんでした。URL欄を長押し／選択してコピーしてください。",
         };
+    }
+
+    // ---- Xへの投稿文テンプレート ----
+    // タイトル・名前・選んだ施設・ハッシュタグ・共有URLから作る。
+    // 「行った」「行きたい」タグは含めない（共有URLと同じ扱い）。
+    // PNG画像は自動添付できないため、投稿画面で選んでもらう案内を出す。
+    private static readonly (string Value, string Label)[] PostStyleOptions =
+    {
+        ("standard", "標準"),
+        ("list", "施設リスト付き"),
+        ("short", "短め"),
+    };
+
+    private void SetPostStyle(string value)
+    {
+        if (postStyle == value)
+        {
+            return;
+        }
+        postStyle = PostStyleOptions.Any(o => o.Value == value) ? value : "standard";
+        // 形式を変えたら作り直しを促す（編集済みの文章を勝手に上書きしない）
+        postText = string.Empty;
+    }
+
+    private void CreatePostText()
+    {
+        if (selected.Count == 0)
+        {
+            return;
+        }
+        var postTitle = string.IsNullOrWhiteSpace(title) ? "私を構成する9つのサウナ" : title.Trim();
+        var name = nickname.Trim();
+        var url = shareUrl ?? Nav.BaseUri;
+        var lines = new List<string>();
+        switch (postStyle)
+        {
+            case "list":
+                lines.Add(name.Length > 0 ? $"{postTitle}（{name}）" : postTitle);
+                for (var i = 0; i < selected.Count; i++)
+                {
+                    var sauna = selected[i];
+                    lines.Add($"{i + 1}. {sauna.Name}（{sauna.Prefecture}）");
+                }
+                break;
+            case "short":
+                lines.Add($"{postTitle}を作りました！");
+                break;
+            default:
+                lines.Add(postTitle);
+                if (name.Length > 0)
+                {
+                    lines.Add($"by {name}");
+                }
+                lines.Add(selected.Count == 9
+                    ? "選んだ9つはこちらです。"
+                    : $"選んだ{selected.Count}つはこちらです（{selected.Count} / 9）。");
+                break;
+        }
+        lines.Add("#私を構成する9つのサウナ #サウナ");
+        lines.Add(url);
+        postText = string.Join("\n", lines);
+        message = shareUrl is null
+            ? "投稿文を作りました。共有URLを作っていないため、このページのURLが入っています。選択を復元できるURLにしたい場合は、先に「共有URLを作る」を押してから作り直してください。"
+            : "投稿文を作りました。コピーするか「Xで投稿する」から開いて、保存したPNG画像を添付してください。";
+    }
+
+    private async Task CopyPostText()
+    {
+        if (string.IsNullOrEmpty(postText))
+        {
+            return;
+        }
+        var ok = await JS.InvokeAsync<bool>("sauna9Share.copyText", postText);
+        message = ok
+            ? "投稿文をコピーしました。Xの投稿画面に貼り付けて、保存したPNG画像を添付してください。"
+            : "コピーできませんでした。投稿文の欄を選択してコピーしてください。";
+    }
+
+    private string XPostUrl =>
+        $"https://x.com/intent/post?text={Uri.EscapeDataString(postText)}";
+
+    // Xの文字数の概算。日本語などの非ASCIIは1文字で2、URLは長さによらず23。
+    // 絵文字などの合字は数え方がずれるため、あくまで目安として表示する。
+    private int PostWeightedLength
+    {
+        get
+        {
+            var total = 0;
+            var i = 0;
+            while (i < postText.Length)
+            {
+                if ((postText.AsSpan(i).StartsWith("https://") ||
+                     postText.AsSpan(i).StartsWith("http://")) &&
+                    (i == 0 || char.IsWhiteSpace(postText[i - 1])))
+                {
+                    total += 23;
+                    while (i < postText.Length && !char.IsWhiteSpace(postText[i]))
+                    {
+                        i++;
+                    }
+                    continue;
+                }
+                total += postText[i] < 128 ? 1 : 2;
+                i++;
+            }
+            return total;
+        }
     }
 
     // 共有URL（?d=...）があれば true。読み取れなくても true を返し、

@@ -214,6 +214,22 @@ label input, label select { margin-top: 4px; color: var(--ink); }
 .secondary-button { background: #fff; color: var(--accent); border: 1px solid var(--accent); }
 .share-url { margin-top: 10px; font-size: 0.85rem; color: var(--muted); }
 
+/* Xへの投稿文テンプレート */
+.post-template { margin-top: 18px; border-top: 1px solid var(--border); padding-top: 4px; }
+.post-text {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+    line-height: 1.6;
+    resize: vertical;
+}
+.post-over { color: #b91c1c; font-weight: 700; }
+
 /* 好み診断 */
 .diag-heading { margin: 18px 0 8px; font-size: 1rem; }
 .diag-region { margin: 10px 0 4px; font-size: 0.8rem; font-weight: 700; color: var(--muted); }
