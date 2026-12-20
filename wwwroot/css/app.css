@@ -288,3 +288,77 @@ label input, label select { margin-top: 4px; color: var(--ink); }
 .mark-button:hover { border-color: var(--accent); }
 .mark-visited { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
 .mark-want { background: #d97706; border-color: #d97706; color: #fff; font-weight: 700; }
+
+/* テーマとフォントの切り替え */
+.appearance { margin-bottom: 14px; }
+.appearance-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+.appearance-label { font-size: 0.85rem; font-weight: 700; color: var(--muted); min-width: 3.5em; }
+.theme-swatch {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+    margin-right: 6px;
+    vertical-align: -2px;
+    border: 1px solid rgba(0, 0, 0, 0.18);
+}
+.swatch-standard { background: linear-gradient(135deg, #0f766e 0 50%, #d97706 50% 100%); }
+.swatch-night { background: linear-gradient(135deg, #1d4ed8, #0f172a); }
+.swatch-forest { background: linear-gradient(135deg, #65a30d, #365314); }
+.swatch-retro { background: linear-gradient(135deg, #f59e0b, #fef3c7); }
+
+/* フォント（端末にある書体だけを使う。外部フォントは読み込まない） */
+.board-panel.font-round .title-input,
+.board-panel.font-round .name-input,
+.board-panel.font-round .tile-name,
+.board-panel.font-round .tile-place {
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Noto Sans JP", sans-serif;
+}
+.board-panel.font-mincho .title-input,
+.board-panel.font-mincho .name-input,
+.board-panel.font-mincho .tile-name,
+.board-panel.font-mincho .tile-place {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+}
+.font-chip-round { font-family: "Hiragino Maru Gothic ProN", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", sans-serif; }
+.font-chip-mincho { font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; }
+
+/* テーマ：夜の水風呂（濃紺〜青緑。タイルは位置ごとに色が変わる） */
+.board-panel.theme-night .tile:not(.tile-empty):nth-child(1) { background: linear-gradient(145deg, #1d4ed8, #172554); }
+.board-panel.theme-night .tile:not(.tile-empty):nth-child(2) { background: linear-gradient(145deg, #0e7490, #164e63); }
+.board-panel.theme-night .tile:not(.tile-empty):nth-child(3) { background: linear-gradient(145deg, #0369a1, #082f49); }
+.board-panel.theme-night .tile:not(.tile-empty):nth-child(4) { background: linear-gradient(145deg, #155e75, #0f172a); }
+.board-panel.theme-night .tile:not(.tile-empty):nth-child(5) { background: linear-gradient(145deg, #2563eb, #1e3a8a); }
+.board-panel.theme-night .tile:not(.tile-empty):nth-child(6) { background: linear-gradient(145deg, #0891b2, #155e75); }
+.board-panel.theme-night .tile:not(.tile-empty):nth-child(7) { background: linear-gradient(145deg, #1e40af, #111827); }
+.board-panel.theme-night .tile:not(.tile-empty):nth-child(8) { background: linear-gradient(145deg, #0f766e, #042f2e); }
+.board-panel.theme-night .tile:not(.tile-empty):nth-child(9) { background: linear-gradient(145deg, #334155, #0f172a); }
+
+/* テーマ：森の外気浴（緑〜茶） */
+.board-panel.theme-forest .tile:not(.tile-empty):nth-child(1) { background: linear-gradient(145deg, #4d7c0f, #365314); }
+.board-panel.theme-forest .tile:not(.tile-empty):nth-child(2) { background: linear-gradient(145deg, #15803d, #14532d); }
+.board-panel.theme-forest .tile:not(.tile-empty):nth-child(3) { background: linear-gradient(145deg, #65a30d, #3f6212); }
+.board-panel.theme-forest .tile:not(.tile-empty):nth-child(4) { background: linear-gradient(145deg, #0f766e, #134e4a); }
+.board-panel.theme-forest .tile:not(.tile-empty):nth-child(5) { background: linear-gradient(145deg, #166534, #052e16); }
+.board-panel.theme-forest .tile:not(.tile-empty):nth-child(6) { background: linear-gradient(145deg, #84cc16, #4d7c0f); }
+.board-panel.theme-forest .tile:not(.tile-empty):nth-child(7) { background: linear-gradient(145deg, #92400e, #451a03); }
+.board-panel.theme-forest .tile:not(.tile-empty):nth-child(8) { background: linear-gradient(145deg, #3f6212, #1a2e05); }
+.board-panel.theme-forest .tile:not(.tile-empty):nth-child(9) { background: linear-gradient(145deg, #15803d, #365314); }
+
+/* テーマ：レトロ銭湯（明るいタイルに濃い文字） */
+.board-panel.theme-retro .tile:not(.tile-empty) { color: #43302b; }
+.board-panel.theme-retro .tile:not(.tile-empty):nth-child(1) { background: linear-gradient(145deg, #fde68a, #f59e0b); }
+.board-panel.theme-retro .tile:not(.tile-empty):nth-child(2) { background: linear-gradient(145deg, #99f6e4, #2dd4bf); }
+.board-panel.theme-retro .tile:not(.tile-empty):nth-child(3) { background: linear-gradient(145deg, #fecaca, #f87171); }
+.board-panel.theme-retro .tile:not(.tile-empty):nth-child(4) { background: linear-gradient(145deg, #bfdbfe, #60a5fa); }
+.board-panel.theme-retro .tile:not(.tile-empty):nth-child(5) { background: linear-gradient(145deg, #fef3c7, #fbbf24); }
+.board-panel.theme-retro .tile:not(.tile-empty):nth-child(6) { background: linear-gradient(145deg, #bbf7d0, #4ade80); }
+.board-panel.theme-retro .tile:not(.tile-empty):nth-child(7) { background: linear-gradient(145deg, #fed7aa, #fb923c); }
+.board-panel.theme-retro .tile:not(.tile-empty):nth-child(8) { background: linear-gradient(145deg, #e0e7ff, #a5b4fc); }
+.board-panel.theme-retro .tile:not(.tile-empty):nth-child(9) { background: linear-gradient(145deg, #fbcfe8, #f472b6); }
+.board-panel.theme-retro .tile-actions button {
+    border-color: rgba(67, 48, 43, 0.45);
+    background: rgba(255, 255, 255, 0.45);
+    color: #43302b;
+}
+.board-panel.theme-retro .tile-mark { background: rgba(67, 48, 43, 0.88); color: #fff7ed; }

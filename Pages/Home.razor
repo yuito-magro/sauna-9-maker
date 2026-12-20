@@ -15,10 +15,40 @@
     <p>行ったサウナ、行きたいサウナ、自分を形作ったサウナを9つ選んで、3×3のグリッドにしよう。</p>
 </section>
 
-<section class="panel board-panel">
+<section class="panel board-panel theme-@theme font-@font">
     <div class="board-head">
         <input class="title-input" @bind="title" @bind:event="oninput" @bind:after="OnBoardEdited" maxlength="40" placeholder="タイトル（例：私を構成する9つのサウナ）" />
         <input class="name-input" @bind="nickname" @bind:event="oninput" @bind:after="OnBoardEdited" maxlength="20" placeholder="名前（ニックネーム）" />
+    </div>
+
+    <div class="appearance">
+        <div class="appearance-row">
+            <span class="appearance-label">テーマ</span>
+            <div class="chip-row">
+                @foreach (var option in ThemeOptions)
+                {
+                    var opt = option;
+                    <button type="button" class="chip @(theme == opt.Value ? "chip-selected" : "")"
+                            aria-pressed="@(theme == opt.Value).ToString().ToLowerInvariant()"
+                            @onclick="async () => await SetTheme(opt.Value)">
+                        <span class="theme-swatch swatch-@opt.Value" aria-hidden="true"></span>@opt.Label
+                    </button>
+                }
+            </div>
+        </div>
+        <div class="appearance-row">
+            <span class="appearance-label">フォント</span>
+            <div class="chip-row">
+                @foreach (var option in FontOptions)
+                {
+                    var opt = option;
+                    <button type="button" class="chip font-chip-@opt.Value @(font == opt.Value ? "chip-selected" : "")"
+                            aria-pressed="@(font == opt.Value).ToString().ToLowerInvariant()"
+                            @onclick="async () => await SetFont(opt.Value)">@opt.Label</button>
+                }
+            </div>
+        </div>
+        <p class="panel-note">テーマとフォントはグリッドとPNG画像の両方に反映され、自動保存と共有URLにも含まれます（外部フォントは読み込まず、端末にある書体を使います）。</p>
     </div>
 
     <div class="grid" aria-label="選んだサウナの3×3グリッド">
@@ -111,7 +141,7 @@
     @if (shareUrl is not null)
     {
         <input class="share-url" readonly value="@shareUrl" aria-label="共有URL" />
-        <p class="panel-note">このURLを開くと、タイトル・名前・選んだサウナ（並び順と自由追加分も含む）が復元されます。選択やタイトルを変えたら、もう一度「共有URLを作る」を押してください。</p>
+        <p class="panel-note">このURLを開くと、タイトル・名前・選んだサウナ（並び順と自由追加分も含む）とテーマ・フォントが復元されます。選択やタイトル、テーマを変えたら、もう一度「共有URLを作る」を押してください。</p>
     }
 </section>
 
@@ -370,6 +400,55 @@
 
     private string title = "私を構成する9つのサウナ";
     private string nickname = string.Empty;
+
+    // ---- テーマとフォント ----
+    // グリッド表示とPNG書き出しの両方に効く。自動保存と共有URLにも含める。
+    // フォントは外部から読み込まず、端末にある書体（ゴシック／丸ゴシック／明朝）を使う。
+    private static readonly (string Value, string Label)[] ThemeOptions =
+    {
+        ("standard", "地方カラー"),
+        ("night", "夜の水風呂"),
+        ("forest", "森の外気浴"),
+        ("retro", "レトロ銭湯"),
+    };
+
+    private static readonly (string Value, string Label)[] FontOptions =
+    {
+        ("standard", "ゴシック"),
+        ("round", "丸ゴシック"),
+        ("mincho", "明朝"),
+    };
+
+    private string theme = "standard";
+    private string font = "standard";
+
+    private static string ValidTheme(string? value) =>
+        ThemeOptions.Any(o => o.Value == value) ? value! : "standard";
+
+    private static string ValidFont(string? value) =>
+        FontOptions.Any(o => o.Value == value) ? value! : "standard";
+
+    private async Task SetTheme(string value)
+    {
+        if (theme == value)
+        {
+            return;
+        }
+        theme = ValidTheme(value);
+        InvalidatePng();
+        await SaveAsync();
+    }
+
+    private async Task SetFont(string value)
+    {
+        if (font == value)
+        {
+            return;
+        }
+        font = ValidFont(value);
+        InvalidatePng();
+        await SaveAsync();
+    }
 
     private string keyword = string.Empty;
     private string regionFilter = string.Empty;
@@ -660,6 +739,8 @@
             {
                 Title = title.Trim(),
                 Nickname = nickname.Trim(),
+                Theme = theme,
+                Font = font,
                 Items = selected.Select(ToShareItem).ToList(),
                 Customs = candidates.Where(s => s.IsCustom).Select(ToShareItem).ToList(),
                 Marks = new Dictionary<string, string>(marks),
@@ -778,6 +859,8 @@
         candidates.RemoveAll(s => s.IsCustom);
         title = "私を構成する9つのサウナ";
         nickname = string.Empty;
+        theme = "standard";
+        font = "standard";
         InvalidatePng();
         message = "保存データを消しました（「行った」「行きたい」タグも含む）。最初から選び直せます。";
     }
@@ -812,6 +895,9 @@
         [JsonPropertyName("v")] public int Version { get; set; } = 1;
         [JsonPropertyName("t")] public string? Title { get; set; }
         [JsonPropertyName("n")] public string? Nickname { get; set; }
+        // テーマ・フォント（古い共有URL・保存データには無いので任意項目）
+        [JsonPropertyName("th")] public string? Theme { get; set; }
+        [JsonPropertyName("f")] public string? Font { get; set; }
         [JsonPropertyName("i")] public List<ShareItem> Items { get; set; } = new();
     }
 
@@ -838,6 +924,8 @@
         {
             Title = title.Trim(),
             Nickname = nickname.Trim(),
+            Theme = theme,
+            Font = font,
             Items = selected.Select(ToShareItem).ToList(),
         };
         var json = JsonSerializer.Serialize(state,
@@ -916,6 +1004,8 @@
     {
         title = Truncate((state.Title ?? "私を構成する9つのサウナ").Trim(), 40);
         nickname = Truncate((state.Nickname ?? string.Empty).Trim(), 20);
+        theme = ValidTheme(state.Theme);
+        font = ValidFont(state.Font);
 
         var skipped = 0;
         foreach (var item in state.Items.Take(9))
@@ -995,6 +1085,8 @@
             {
                 title = string.IsNullOrWhiteSpace(title) ? "私を構成する9つのサウナ" : title.Trim(),
                 nickname = nickname.Trim(),
+                theme,
+                font,
                 tiles = selected.Select(s => new
                 {
                     name = s.Name,

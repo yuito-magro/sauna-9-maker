@@ -7,6 +7,7 @@ window.sauna9Export = {
         var title = (payload && payload.title) || "私を構成する9つのサウナ";
         var nickname = (payload && payload.nickname) || "";
         var tiles = (payload && payload.tiles) || [];
+        var theme = themePalette(payload && payload.theme);
 
         var W = 1200, H = 1440;
         var canvas = document.createElement("canvas");
@@ -14,26 +15,26 @@ window.sauna9Export = {
         canvas.height = H;
         var ctx = canvas.getContext("2d");
 
-        var fontFamily = '"Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Noto Sans JP", sans-serif';
+        var fontFamily = fontFamilyFor(payload && payload.font);
 
         // 背景
-        ctx.fillStyle = "#f6f3ec";
+        ctx.fillStyle = theme.bg;
         ctx.fillRect(0, 0, W, H);
 
         // ヘッダー（タイトルと名前）
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
-        ctx.fillStyle = "#0f766e";
+        ctx.fillStyle = theme.accent;
         ctx.font = "700 30px " + fontFamily;
         ctx.fillText("S A U N A   9   M A K E R", W / 2, 72);
 
-        ctx.fillStyle = "#1f2937";
+        ctx.fillStyle = theme.ink;
         var titleSize = fitFontSize(ctx, title, W - 160, 64, 700, fontFamily);
         ctx.font = "700 " + titleSize + "px " + fontFamily;
         ctx.fillText(title, W / 2, 140);
 
         if (nickname) {
-            ctx.fillStyle = "#6b7280";
+            ctx.fillStyle = theme.muted;
             ctx.font = "400 36px " + fontFamily;
             ctx.fillText(nickname, W / 2, 202);
         }
@@ -52,19 +53,19 @@ window.sauna9Export = {
             if (!sauna) {
                 // 未選択タイル
                 roundRect(ctx, x, y, tile, tile, 28);
-                ctx.fillStyle = "#efe9db";
+                ctx.fillStyle = theme.emptyBg;
                 ctx.fill();
                 ctx.save();
                 ctx.setLineDash([12, 10]);
                 ctx.lineWidth = 4;
-                ctx.strokeStyle = "#d8cfba";
+                ctx.strokeStyle = theme.emptyBorder;
                 ctx.stroke();
                 ctx.restore();
-                ctx.fillStyle = "#9a917e";
+                ctx.fillStyle = theme.emptyInk;
                 ctx.font = "400 34px " + fontFamily;
                 ctx.fillText("未選択", x + tile / 2, y + tile / 2);
             } else {
-                var colors = regionColors(sauna.region);
+                var colors = theme.tiles ? theme.tiles[i] : regionColors(sauna.region);
                 var grad = ctx.createLinearGradient(x, y, x + tile, y + tile);
                 grad.addColorStop(0, colors[0]);
                 grad.addColorStop(1, colors[1]);
@@ -73,7 +74,7 @@ window.sauna9Export = {
                 ctx.fill();
 
                 // 施設名（中央、最大4行まで折り返し）
-                ctx.fillStyle = "#ffffff";
+                ctx.fillStyle = theme.tileInk;
                 var lines = wrapText(ctx, sauna.name, tile - 48, 44, 700, fontFamily, 4);
                 var lineHeight = 56;
                 var place = sauna.prefecture + (sauna.city ? "・" + sauna.city : "");
@@ -94,16 +95,16 @@ window.sauna9Export = {
                 ctx.font = "700 26px " + fontFamily;
                 var markWidth = ctx.measureText(sauna.mark).width + 36;
                 roundRect(ctx, x + tile - markWidth - 18, y + 16, markWidth, 44, 22);
-                ctx.fillStyle = "rgba(255, 255, 255, 0.92)";
+                ctx.fillStyle = theme.badgeBg;
                 ctx.fill();
-                ctx.fillStyle = "#1f2937";
+                ctx.fillStyle = theme.badgeInk;
                 ctx.fillText(sauna.mark, x + tile - markWidth / 2 - 18, y + 39);
             }
 
             // 番号
             ctx.textAlign = "left";
             ctx.globalAlpha = 0.8;
-            ctx.fillStyle = sauna ? "#ffffff" : "#9a917e";
+            ctx.fillStyle = sauna ? theme.tileInk : theme.emptyInk;
             ctx.font = "700 32px " + fontFamily;
             ctx.fillText(String(i + 1), x + 24, y + 36);
             ctx.globalAlpha = 1;
@@ -111,13 +112,73 @@ window.sauna9Export = {
         }
 
         // フッター
-        ctx.fillStyle = "#6b7280";
+        ctx.fillStyle = theme.muted;
         ctx.font = "400 28px " + fontFamily;
         ctx.fillText("#私を構成する9つのサウナ", W / 2, H - 56);
 
         return canvas.toDataURL("image/png");
     }
 };
+
+
+// テーマごとの色。standard は地方ごとの色（tiles が null）を使う。
+// タイルの色は位置（0〜8）で決まるので、画面表示（CSS）とそろう。
+function themePalette(theme) {
+    switch (theme) {
+        case "night":
+            return {
+                bg: "#0f172a", accent: "#7dd3fc", ink: "#f1f5f9", muted: "#94a3b8",
+                emptyBg: "#1e293b", emptyBorder: "#334155", emptyInk: "#94a3b8",
+                tileInk: "#ffffff", badgeBg: "rgba(255, 255, 255, 0.92)", badgeInk: "#1f2937",
+                tiles: [
+                    ["#1d4ed8", "#172554"], ["#0e7490", "#164e63"], ["#0369a1", "#082f49"],
+                    ["#155e75", "#0f172a"], ["#2563eb", "#1e3a8a"], ["#0891b2", "#155e75"],
+                    ["#1e40af", "#111827"], ["#0f766e", "#042f2e"], ["#334155", "#0f172a"]
+                ]
+            };
+        case "forest":
+            return {
+                bg: "#f2f5ec", accent: "#3f6212", ink: "#1f2937", muted: "#6b7280",
+                emptyBg: "#e7edd9", emptyBorder: "#cbd5b5", emptyInk: "#7c8a5f",
+                tileInk: "#ffffff", badgeBg: "rgba(255, 255, 255, 0.92)", badgeInk: "#1f2937",
+                tiles: [
+                    ["#4d7c0f", "#365314"], ["#15803d", "#14532d"], ["#65a30d", "#3f6212"],
+                    ["#0f766e", "#134e4a"], ["#166534", "#052e16"], ["#84cc16", "#4d7c0f"],
+                    ["#92400e", "#451a03"], ["#3f6212", "#1a2e05"], ["#15803d", "#365314"]
+                ]
+            };
+        case "retro":
+            return {
+                bg: "#fdf6e3", accent: "#b45309", ink: "#43302b", muted: "#8a6d5c",
+                emptyBg: "#f7ecd2", emptyBorder: "#e3d0a8", emptyInk: "#a68a64",
+                tileInk: "#43302b", badgeBg: "rgba(67, 48, 43, 0.88)", badgeInk: "#fff7ed",
+                tiles: [
+                    ["#fde68a", "#f59e0b"], ["#99f6e4", "#2dd4bf"], ["#fecaca", "#f87171"],
+                    ["#bfdbfe", "#60a5fa"], ["#fef3c7", "#fbbf24"], ["#bbf7d0", "#4ade80"],
+                    ["#fed7aa", "#fb923c"], ["#e0e7ff", "#a5b4fc"], ["#fbcfe8", "#f472b6"]
+                ]
+            };
+        default:
+            return {
+                bg: "#f6f3ec", accent: "#0f766e", ink: "#1f2937", muted: "#6b7280",
+                emptyBg: "#efe9db", emptyBorder: "#d8cfba", emptyInk: "#9a917e",
+                tileInk: "#ffffff", badgeBg: "rgba(255, 255, 255, 0.92)", badgeInk: "#1f2937",
+                tiles: null
+            };
+    }
+}
+
+// フォントは外部から読み込まず、端末にある書体だけを使う。
+function fontFamilyFor(font) {
+    switch (font) {
+        case "round":
+            return '"Hiragino Maru Gothic ProN", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Noto Sans JP", sans-serif';
+        case "mincho":
+            return '"Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif';
+        default:
+            return '"Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Noto Sans JP", sans-serif';
+    }
+}
 
 function regionColors(region) {
     switch (region) {
