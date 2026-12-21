@@ -1130,7 +1130,11 @@
     "prefecture": "滋賀県",
     "city": "近江八幡市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "自然"
+    ]
   },
   {
     "id": "s110",
@@ -1138,7 +1142,10 @@
     "prefecture": "京都府",
     "city": "京都市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s111",
@@ -1228,7 +1235,10 @@
     "prefecture": "兵庫県",
     "city": "西宮市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s119",
@@ -1244,7 +1254,10 @@
     "prefecture": "奈良県",
     "city": "橿原市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s121",
@@ -1260,7 +1273,10 @@
     "prefecture": "和歌山県",
     "city": "和歌山市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s123",
@@ -1268,7 +1284,12 @@
     "prefecture": "和歌山県",
     "city": "西牟婁郡白浜町",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "スーパー銭湯",
+      "自然"
+    ]
   },
   {
     "id": "s124",
@@ -1722,7 +1743,12 @@
     "prefecture": "滋賀県",
     "city": "蒲生郡日野町",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "マイルド",
+      "ロウリュ",
+      "レトロ"
+    ]
   },
   {
     "id": "s165",
@@ -1862,7 +1888,12 @@
     "prefecture": "京都府",
     "city": "南丹市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系",
+      "自然"
+    ]
   },
   {
     "id": "s177",
@@ -1870,7 +1901,10 @@
     "prefecture": "京都府",
     "city": "舞鶴市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s178",
@@ -2012,7 +2046,10 @@
     "prefecture": "大阪府",
     "city": "茨木市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s190",
@@ -2226,7 +2263,10 @@
     "prefecture": "奈良県",
     "city": "橿原市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s209",
@@ -2256,7 +2296,10 @@
     "prefecture": "奈良県",
     "city": "生駒郡三郷町",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s212",
@@ -2289,7 +2332,11 @@
     "prefecture": "奈良県",
     "city": "吉野郡下北山村",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "自然系",
+      "自然"
+    ]
   },
   {
     "id": "s215",
@@ -2344,7 +2391,11 @@
     "prefecture": "和歌山県",
     "city": "和歌山市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "自然"
+    ]
   },
   {
     "id": "s220",
@@ -2466,7 +2517,13 @@
     "prefecture": "和歌山県",
     "city": "西牟婁郡白浜町",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "静か",
+      "ホテル・旅館",
+      "自然系",
+      "自然"
+    ]
   },
   {
     "id": "s231",
