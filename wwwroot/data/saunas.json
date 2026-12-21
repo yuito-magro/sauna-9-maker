@@ -5,7 +5,12 @@
     "prefecture": "北海道",
     "city": "札幌市",
     "region": "北海道",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "にぎやか",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s002",
@@ -13,7 +18,15 @@
     "prefecture": "北海道",
     "city": "帯広市",
     "region": "北海道",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "ホテル・旅館",
+      "自然系",
+      "静か",
+      "自然"
+    ]
   },
   {
     "id": "s003",
@@ -21,7 +34,13 @@
     "prefecture": "青森県",
     "city": "青森市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系",
+      "自然",
+      "レトロ"
+    ]
   },
   {
     "id": "s004",
@@ -29,7 +48,10 @@
     "prefecture": "岩手県",
     "city": "盛岡市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
   },
   {
     "id": "s005",
@@ -37,7 +59,13 @@
     "prefecture": "宮城県",
     "city": "仙台市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "水風呂キンキン",
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s006",
@@ -45,7 +73,10 @@
     "prefecture": "秋田県",
     "city": "秋田市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s007",
@@ -592,7 +623,14 @@
     "prefecture": "北海道",
     "city": "小樽市",
     "region": "北海道",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "外気浴",
+      "自然系",
+      "自然"
+    ]
   },
   {
     "id": "s057",
@@ -600,7 +638,11 @@
     "prefecture": "北海道",
     "city": "函館市",
     "region": "北海道",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "自然"
+    ]
   },
   {
     "id": "s058",
@@ -608,7 +650,10 @@
     "prefecture": "北海道",
     "city": "札幌市",
     "region": "北海道",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "マイルド"
+    ]
   },
   {
     "id": "s059",
@@ -616,7 +661,10 @@
     "prefecture": "青森県",
     "city": "青森市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s060",
@@ -624,7 +672,11 @@
     "prefecture": "青森県",
     "city": "八戸市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "銭湯",
+      "レトロ"
+    ]
   },
   {
     "id": "s061",
@@ -640,7 +692,10 @@
     "prefecture": "岩手県",
     "city": "盛岡市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s063",
@@ -648,7 +703,13 @@
     "prefecture": "宮城県",
     "city": "仙台市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s064",
@@ -656,7 +717,12 @@
     "prefecture": "宮城県",
     "city": "仙台市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s065",
@@ -664,7 +730,10 @@
     "prefecture": "秋田県",
     "city": "秋田市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s066",
@@ -672,7 +741,10 @@
     "prefecture": "秋田県",
     "city": "秋田市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s067",
@@ -703,7 +775,10 @@
     "prefecture": "福島県",
     "city": "郡山市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s070",
@@ -711,7 +786,12 @@
     "prefecture": "福島県",
     "city": "いわき市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系",
+      "自然"
+    ]
   },
   {
     "id": "s071",
@@ -3992,7 +4072,11 @@
     "prefecture": "北海道",
     "city": "札幌市",
     "region": "北海道",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s360",
@@ -4134,7 +4218,11 @@
     "prefecture": "青森県",
     "city": "青森市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "自然系"
+    ]
   },
   {
     "id": "s372",
@@ -4142,7 +4230,10 @@
     "prefecture": "青森県",
     "city": "青森市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s373",
@@ -4233,7 +4324,10 @@
     "prefecture": "岩手県",
     "city": "一関市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s381",
@@ -4264,7 +4358,11 @@
     "prefecture": "岩手県",
     "city": "二戸市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系"
+    ]
   },
   {
     "id": "s384",
@@ -4353,7 +4451,11 @@
     "prefecture": "宮城県",
     "city": "富谷市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s392",
@@ -4405,7 +4507,12 @@
     "prefecture": "宮城県",
     "city": "仙台市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "外気浴",
+      "静か",
+      "自然"
+    ]
   },
   {
     "id": "s397",
@@ -4491,7 +4598,10 @@
     "prefecture": "秋田県",
     "city": "能代市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s405",
@@ -4654,7 +4764,11 @@
     "prefecture": "福島県",
     "city": "福島市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "自然系",
+      "レトロ"
+    ]
   },
   {
     "id": "s419",
@@ -4736,7 +4850,11 @@
     "prefecture": "福島県",
     "city": "南相馬市",
     "region": "東北",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "自然系",
+      "自然"
+    ]
   },
   {
     "id": "s426",
