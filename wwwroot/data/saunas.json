@@ -563,7 +563,11 @@
     "prefecture": "熊本県",
     "city": "熊本市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "アウフグース",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s052",
@@ -1646,7 +1650,10 @@
     "prefecture": "長崎県",
     "city": "長崎市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s149",
@@ -1715,7 +1722,12 @@
     "prefecture": "宮崎県",
     "city": "宮崎市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s155",
@@ -1723,7 +1735,11 @@
     "prefecture": "宮崎県",
     "city": "宮崎市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然"
+    ]
   },
   {
     "id": "s156",
@@ -1743,7 +1759,12 @@
     "prefecture": "鹿児島県",
     "city": "指宿市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然",
+      "レトロ"
+    ]
   },
   {
     "id": "s158",
@@ -6503,7 +6524,12 @@
     "prefecture": "佐賀県",
     "city": "西松浦郡有田町",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯",
+      "静か",
+      "自然"
+    ]
   },
   {
     "id": "s567",
@@ -6565,7 +6591,13 @@
     "prefecture": "長崎県",
     "city": "長崎市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "水風呂やさしめ",
+      "ロウリュ",
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s573",
@@ -6584,7 +6616,10 @@
     "prefecture": "長崎県",
     "city": "佐世保市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s575",
@@ -6592,7 +6627,10 @@
     "prefecture": "長崎県",
     "city": "東彼杵郡川棚町",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s576",
@@ -6600,7 +6638,10 @@
     "prefecture": "長崎県",
     "city": "東彼杵郡波佐見町",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s577",
@@ -6608,7 +6649,10 @@
     "prefecture": "長崎県",
     "city": "諫早市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s578",
@@ -6616,7 +6660,10 @@
     "prefecture": "長崎県",
     "city": "諫早市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s579",
@@ -6670,7 +6717,10 @@
     "prefecture": "熊本県",
     "city": "菊池郡菊陽町",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s584",
@@ -6702,7 +6752,11 @@
     "prefecture": "熊本県",
     "city": "阿蘇市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "静か",
+      "銭湯"
+    ]
   },
   {
     "id": "s587",
@@ -6745,7 +6799,13 @@
     "prefecture": "大分県",
     "city": "大分市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "外気浴",
+      "スーパー銭湯",
+      "モダン"
+    ]
   },
   {
     "id": "s591",
@@ -6778,7 +6838,10 @@
     "prefecture": "大分県",
     "city": "由布市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s594",
@@ -6786,7 +6849,12 @@
     "prefecture": "大分県",
     "city": "中津市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館",
+      "自然系",
+      "自然"
+    ]
   },
   {
     "id": "s595",
@@ -6889,7 +6957,10 @@
     "prefecture": "宮崎県",
     "city": "都城市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s604",
@@ -7002,7 +7073,10 @@
     "prefecture": "鹿児島県",
     "city": "鹿児島市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "銭湯"
+    ]
   },
   {
     "id": "s614",
@@ -7029,7 +7103,10 @@
     "prefecture": "鹿児島県",
     "city": "鹿児島市",
     "region": "九州・沖縄",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s617",
