@@ -232,7 +232,12 @@
     "prefecture": "石川県",
     "city": "金沢市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "銭湯",
+      "ロウリュ",
+      "アウフグース"
+    ]
   },
   {
     "id": "s022",
@@ -1137,7 +1142,11 @@
     "prefecture": "愛知県",
     "city": "名古屋市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "にぎやか",
+      "自然"
+    ]
   },
   {
     "id": "s103",
@@ -1145,7 +1154,12 @@
     "prefecture": "愛知県",
     "city": "知立市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "水風呂キンキン",
+      "静か"
+    ]
   },
   {
     "id": "s104",
@@ -2889,7 +2903,10 @@
     "prefecture": "岐阜県",
     "city": "岐阜市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め"
+    ]
   },
   {
     "id": "s254",
@@ -3076,7 +3093,10 @@
     "prefecture": "静岡県",
     "city": "浜松市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s271",
@@ -3195,7 +3215,12 @@
     "prefecture": "長野県",
     "city": "下伊那郡阿智村",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "静か",
+      "自然"
+    ]
   },
   {
     "id": "s281",
@@ -5971,7 +5996,10 @@
     "prefecture": "新潟県",
     "city": "上越市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め"
+    ]
   },
   {
     "id": "s519",
@@ -5991,7 +6019,13 @@
     "prefecture": "新潟県",
     "city": "十日町市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "水風呂キンキン",
+      "外気浴",
+      "自然"
+    ]
   },
   {
     "id": "s521",
@@ -6256,7 +6290,10 @@
     "prefecture": "福井県",
     "city": "坂井市",
     "region": "中部",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "自然"
+    ]
   },
   {
     "id": "s544",
