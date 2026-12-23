@@ -474,7 +474,10 @@
     "prefecture": "広島県",
     "city": "広島市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s043",
@@ -1417,7 +1420,10 @@
     "prefecture": "鳥取県",
     "city": "米子市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s126",
@@ -1548,7 +1554,10 @@
     "prefecture": "香川県",
     "city": "丸亀市",
     "region": "四国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め"
+    ]
   },
   {
     "id": "s138",
@@ -1583,7 +1592,11 @@
     "prefecture": "高知県",
     "city": "高知市",
     "region": "四国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "アウフグース"
+    ]
   },
   {
     "id": "s141",
@@ -5020,7 +5033,11 @@
     "prefecture": "鳥取県",
     "city": "鳥取市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ",
+      "自然"
+    ]
   },
   {
     "id": "s435",
@@ -5371,7 +5388,10 @@
     "prefecture": "広島県",
     "city": "東広島市",
     "region": "中国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ホテル・旅館"
+    ]
   },
   {
     "id": "s464",
@@ -5742,7 +5762,10 @@
     "prefecture": "香川県",
     "city": "仲多度郡まんのう町",
     "region": "四国",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "自然"
+    ]
   },
   {
     "id": "s496",
