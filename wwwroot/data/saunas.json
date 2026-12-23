@@ -92,7 +92,11 @@
     "prefecture": "茨城県",
     "city": "猿島郡境町",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "マイルド"
+    ]
   },
   {
     "id": "s010",
@@ -885,7 +889,10 @@
     "prefecture": "千葉県",
     "city": "船橋市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "ロウリュ"
+    ]
   },
   {
     "id": "s079",
@@ -915,7 +922,10 @@
     "prefecture": "東京都",
     "city": "新宿区",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め"
+    ]
   },
   {
     "id": "s082",
@@ -3654,7 +3664,10 @@
     "prefecture": "群馬県",
     "city": "吾妻郡草津町",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "自然"
+    ]
   },
   {
     "id": "s318",
@@ -3662,7 +3675,11 @@
     "prefecture": "群馬県",
     "city": "前橋市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め",
+      "レトロ"
+    ]
   },
   {
     "id": "s319",
@@ -4087,7 +4104,10 @@
     "prefecture": "神奈川県",
     "city": "横須賀市",
     "region": "関東",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "熱め"
+    ]
   },
   {
     "id": "s357",
