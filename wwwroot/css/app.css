@@ -258,6 +258,20 @@ label input, label select { margin-top: 4px; color: var(--ink); }
 .result-main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
 .result-name { font-weight: 700; }
 .result-reasons { margin: 4px 0 0; font-size: 0.85rem; color: var(--accent); }
+/* 営業形態の注記（男性専用・貸切・水着着用・予約制など） */
+.sauna-notes { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0 0; }
+.candidate-main .sauna-notes { flex: 1 1 100%; }
+.note-badge {
+    padding: 1px 8px;
+    border: 1px solid #d97706;
+    border-radius: 999px;
+    background: #fffbeb;
+    color: #92400e;
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: nowrap;
+}
 .result-reasons-unknown { color: var(--muted); }
 .result-swap { margin: 4px 0 0; font-size: 0.85rem; }
 .result-swap:disabled { opacity: 0.45; cursor: default; text-decoration: none; }
@@ -279,6 +293,7 @@ label input, label select { margin-top: 4px; color: var(--ink); }
 .candidate-main {
     flex: 1 1 100%;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 8px;
     text-align: left;

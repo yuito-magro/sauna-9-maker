@@ -183,7 +183,7 @@
 
 <section class="panel">
     <h2>好み診断でおすすめ9つを出す</h2>
-    <p class="panel-note">行きたい都道府県と好みを選ぶと、その範囲で好みに合うサウナ9つを理由つきで提案します。特徴タグは公式サイト等の公開情報で確認できたものだけを使っています。男性専用・貸切などの営業形態は表示していないので、行く前に公式サイトで確認してください。</p>
+    <p class="panel-note">行きたい都道府県と好みを選ぶと、その範囲で好みに合うサウナ9つを理由つきで提案します。特徴タグと、男性専用・貸切・水着着用・予約制などの注記は、公式サイト等の公開情報で確認できたものだけを表示しています。注記がない施設でも制限がある場合があるので、行く前に公式サイトで確認してください。</p>
 
     <h3 class="diag-heading">1. 行きたい都道府県を選ぶ（複数OK）</h3>
     @foreach (var region in Regions)
@@ -250,6 +250,13 @@
                         <span class="result-name">@(index + 1). @result.Sauna.Name</span>
                         <span class="candidate-place">@result.Sauna.Prefecture@(string.IsNullOrWhiteSpace(result.Sauna.City) ? "" : $"・{result.Sauna.City}")</span>
                     </div>
+                    @if (result.Sauna.Notes.Count > 0)
+                    {
+                        <p class="sauna-notes">@foreach (var note in result.Sauna.Notes)
+                        {
+                            <span class="note-badge">@note</span>
+                        }</p>
+                    }
                     @if (result.Reasons.Count > 0)
                     {
                         <p class="result-reasons">@string.Join("／", result.Reasons)</p>
@@ -343,6 +350,13 @@
                             <span class="candidate-name">@sauna.Name</span>
                             <span class="candidate-place">@sauna.Prefecture@(string.IsNullOrWhiteSpace(sauna.City) ? "" : $"・{sauna.City}")</span>
                             <span class="candidate-state">@(isSelected ? "選択中" : "選ぶ")</span>
+                            @if (sauna.Notes.Count > 0)
+                            {
+                                <span class="sauna-notes">@foreach (var note in sauna.Notes)
+                                {
+                                    <span class="note-badge">@note</span>
+                                }</span>
+                            }
                         </button>
                         <span class="mark-actions">
                             <button type="button" class="mark-button @(MarkOf(sauna) == "visited" ? "mark-visited" : "")"
@@ -608,7 +622,8 @@
         (string.IsNullOrWhiteSpace(keyword) ||
          s.Name.Contains(keyword.Trim(), StringComparison.OrdinalIgnoreCase) ||
          s.City.Contains(keyword.Trim(), StringComparison.OrdinalIgnoreCase) ||
-         s.Prefecture.Contains(keyword.Trim(), StringComparison.OrdinalIgnoreCase)));
+         s.Prefecture.Contains(keyword.Trim(), StringComparison.OrdinalIgnoreCase) ||
+         s.Notes.Any(n => n.Contains(keyword.Trim(), StringComparison.OrdinalIgnoreCase))));
 
     private void OnRegionChanged()
     {

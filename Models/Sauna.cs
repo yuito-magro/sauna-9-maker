@@ -18,4 +18,13 @@ public sealed class Sauna
     /// 自由追加・共有URL・localStorageでは使わないため、既存データには影響しない。
     /// </summary>
     public List<string> Tags { get; set; } = new();
+
+    /// <summary>
+    /// 営業形態の注記（例: 男性専用、貸切、水着着用、予約制）。
+    /// 公式サイト等の公開情報で確認できたものだけを付ける。未確認の施設は空で、
+    /// 注記がないことは「制限がない」ことを意味しない。
+    /// 候補リストと好み診断の結果にだけ表示し、グリッド・PNG・共有URL・
+    /// localStorageには含めないため、既存データには影響しない。
+    /// </summary>
+    public List<string> Notes { get; set; } = new();
 }
