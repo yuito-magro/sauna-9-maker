@@ -1376,7 +1376,10 @@
     "prefecture": "奈良県",
     "city": "奈良市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "スーパー銭湯"
+    ]
   },
   {
     "id": "s122",
@@ -2018,7 +2021,10 @@
     "prefecture": "京都府",
     "city": "福知山市",
     "region": "近畿",
-    "isCustom": false
+    "isCustom": false,
+    "tags": [
+      "自然"
+    ]
   },
   {
     "id": "s176",
