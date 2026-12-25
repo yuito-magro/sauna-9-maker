@@ -229,6 +229,18 @@
         </div>
     }
 
+    <h3 class="diag-heading">3. 除きたい施設（任意）</h3>
+    <p class="panel-note">公式情報で注記が確認できている施設だけが対象です。注記がない施設でも制限がある場合があるので、行く前に公式サイトで確認してください。</p>
+    <div class="chip-row">
+        @foreach (var option in DiagExclusions)
+        {
+            var opt = option;
+            <button type="button" class="chip @(diagExclusions.Contains(opt.Key) ? "chip-selected" : "")"
+                    aria-pressed="@diagExclusions.Contains(opt.Key).ToString().ToLowerInvariant()"
+                    @onclick="() => ToggleDiagExclusion(opt.Key)">@opt.Label</button>
+        }
+    </div>
+
     <button type="button" class="primary-button" disabled="@(diagPrefs.Count == 0 || !loaded)" @onclick="RunDiagnosis">
         おすすめ9つを出す
     </button>
@@ -239,7 +251,7 @@
 
     @if (diagResults.Count > 0)
     {
-        <h3 class="diag-heading">3. おすすめの9つ</h3>
+        <h3 class="diag-heading">4. おすすめの9つ</h3>
         <ol class="result-list">
             @for (var i = 0; i < diagResults.Count; i++)
             {
@@ -579,6 +591,17 @@
         ["heat"] = "", ["water"] = "", ["loyly"] = "", ["outdoor"] = "",
         ["mood"] = "", ["type"] = "", ["atmosphere"] = "",
     };
+    // 注記による除外。貸切家族風呂「あり」のような任意の設備や、
+    // 水着で入れるエリアが「ある」だけの施設は除かないよう、
+    // 制限がはっきりした注記だけを対象にする。
+    private static readonly (string Key, string Label)[] DiagExclusions =
+    {
+        ("male-only", "男性専用・男性のみを除く"),
+        ("swimsuit-required", "水着着用必須を除く"),
+        ("private-or-reservation", "貸切のみ・予約制を除く"),
+    };
+
+    private readonly HashSet<string> diagExclusions = new();
     private readonly List<DiagResult> diagResults = new();
     private readonly List<DiagResult> diagReserve = new();
     private string diagMessage = string.Empty;
@@ -1282,6 +1305,37 @@
         }
     }
 
+    private void ToggleDiagExclusion(string key)
+    {
+        if (!diagExclusions.Remove(key))
+        {
+            diagExclusions.Add(key);
+        }
+    }
+
+    private bool IsExcludedByNotes(Sauna sauna)
+    {
+        foreach (var note in sauna.Notes)
+        {
+            if (diagExclusions.Contains("male-only") &&
+                (note.Contains("男性専用") || note.Contains("男性のみ")))
+            {
+                return true;
+            }
+            if (diagExclusions.Contains("swimsuit-required") &&
+                note.Contains("着用必須"))
+            {
+                return true;
+            }
+            if (diagExclusions.Contains("private-or-reservation") &&
+                (note == "予約制" || note == "貸切" || note.StartsWith("貸切風呂のみ")))
+            {
+                return true;
+            }
+        }
+        return false;
+    }
+
     // 回答と特徴タグの一致でスコア付けする。
     // 一致 +10、反対の特徴 -4、確認済みタグの多さで最大 +5、タグなし -3。
     private DiagResult ScoreForDiagnosis(Sauna sauna)
@@ -1344,8 +1398,12 @@
             diagMessage = "行きたい都道府県を1つ以上選んでください。";
             return;
         }
-        var ranked = candidates
+        var inRange = candidates
             .Where(s => !s.IsCustom && diagPrefs.Contains(s.Prefecture))
+            .ToList();
+        var excludedCount = inRange.Count(IsExcludedByNotes);
+        var ranked = inRange
+            .Where(s => !IsExcludedByNotes(s))
             .Select(ScoreForDiagnosis)
             .OrderByDescending(r => r.Score)
             .ThenByDescending(r => r.Sauna.Tags.Count)
@@ -1353,7 +1411,9 @@
             .ToList();
         if (ranked.Count < 9)
         {
-            diagMessage = $"選んだ都道府県の候補は{ranked.Count}件で、9件に足りません。都道府県を増やしてください。";
+            diagMessage = excludedCount > 0
+                ? $"除きたい施設を外すと候補は{ranked.Count}件で、9件に足りません。都道府県を増やすか、除外を減らしてください。"
+                : $"選んだ都道府県の候補は{ranked.Count}件で、9件に足りません。都道府県を増やしてください。";
             return;
         }
         // 同じ市区町村・同じ都道府県（複数選択時）に偏らないよう、
@@ -1384,6 +1444,10 @@
         diagMessage = answered == 0
             ? "好みはすべて「こだわらない」だったので、確認済みの特徴が多い順に提案しています。"
             : "好みに合う順に9つ提案しました。気に入らないものは次点候補と入れ替えられます。";
+        if (excludedCount > 0)
+        {
+            diagMessage += $"（注記で{excludedCount}件を除きました）";
+        }
     }
 
     private void SwapDiagResult(int index)
