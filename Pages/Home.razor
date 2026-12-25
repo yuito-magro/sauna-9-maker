@@ -1328,7 +1328,8 @@
                 return true;
             }
             if (diagExclusions.Contains("private-or-reservation") &&
-                (note == "予約制" || note == "貸切" || note.StartsWith("貸切風呂のみ")))
+                (note == "予約制" || note == "貸切" || note.StartsWith("貸切風呂のみ") ||
+                 note.StartsWith("貸切サウナのみ") || note.StartsWith("貸切のみ")))
             {
                 return true;
             }
